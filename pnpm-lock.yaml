@@ -69,77 +69,77 @@ importers:
         specifier: 2.1.0
         version: 2.1.0(@types/node@22.20.1)(jiti@2.7.0)(terser@5.51.2)(typescript@5.9.3)(yaml@2.9.1)
       '@schemastud/blockdoc':
-        specifier: github:schemastud/js#2d3a1a1af7635e75eb6c8ea0b734e909e70ef326&path:/blockdoc
-        version: https://codeload.github.com/schemastud/js/tar.gz/2d3a1a1af7635e75eb6c8ea0b734e909e70ef326#path:/blockdoc(7q3ivawqsp66dc272adkzydtca)
+        specifier: github:schemastud/js#189e6fdbcb2e69d52962573916f76e9dcaa0dcd5&path:/blockdoc
+        version: https://codeload.github.com/schemastud/js/tar.gz/189e6fdbcb2e69d52962573916f76e9dcaa0dcd5#path:/blockdoc(5qrdeajtfrfhc6kbwn7vndojse)
       '@schemastud/chat':
-        specifier: github:schemastud/js#9155a99b2b6b6f5ead0d412a7b2e4eb819b67e69&path:/chat
-        version: https://codeload.github.com/schemastud/js/tar.gz/9155a99b2b6b6f5ead0d412a7b2e4eb819b67e69#path:/chat(bif6h2wsj2jj3uwhpuhqnbl7my)
+        specifier: github:schemastud/js#add66ab4f6e7a6736bf37773c8135e6ebe1328ef&path:/chat
+        version: https://codeload.github.com/schemastud/js/tar.gz/add66ab4f6e7a6736bf37773c8135e6ebe1328ef#path:/chat(7wn5wr5qqiib5vp54syr3n3rn4)
       '@schemastud/combobox':
-        specifier: github:schemastud/js#9d4997753a6c0a241534453cffdc0ee00c494077&path:/combobox
-        version: https://codeload.github.com/schemastud/js/tar.gz/9d4997753a6c0a241534453cffdc0ee00c494077#path:/combobox(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(react@19.2.8)
+        specifier: github:schemastud/js#a0d285113e3dc8c3e757392466ec019838d7f90b&path:/combobox
+        version: https://codeload.github.com/schemastud/js/tar.gz/a0d285113e3dc8c3e757392466ec019838d7f90b#path:/combobox(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(react@19.2.8)
       '@schemastud/facets':
-        specifier: github:schemastud/js#4414044f4b3297a84b1eb158be39236ce966fa17&path:/facets
-        version: https://codeload.github.com/schemastud/js/tar.gz/4414044f4b3297a84b1eb158be39236ce966fa17#path:/facets(@schemastud/combobox@https://codeload.github.com/schemastud/js/tar.gz/9d4997753a6c0a241534453cffdc0ee00c494077#path:/combobox(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(react@19.2.8))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(@tanstack/react-query@5.101.4(react@19.2.8))(lucide-react@0.475.0(react@19.2.8))(react@19.2.8)
+        specifier: github:schemastud/js#0ab74e7b908e9068bf1ad0ee2ea18318bc31b378&path:/facets
+        version: https://codeload.github.com/schemastud/js/tar.gz/0ab74e7b908e9068bf1ad0ee2ea18318bc31b378#path:/facets(@schemastud/combobox@https://codeload.github.com/schemastud/js/tar.gz/a0d285113e3dc8c3e757392466ec019838d7f90b#path:/combobox(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(react@19.2.8))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(@tanstack/react-query@5.101.4(react@19.2.8))(lucide-react@0.475.0(react@19.2.8))(react@19.2.8)
       '@schemastud/frame':
-        specifier: github:schemastud/js#c84b1a8a77cdb0a0ff6f2dabb6414b511ea1831c&path:/frame
-        version: https://codeload.github.com/schemastud/js/tar.gz/c84b1a8a77cdb0a0ff6f2dabb6414b511ea1831c#path:/frame(djb4gck7ccejblrp6fft6fkmle)
+        specifier: github:schemastud/js#55e216ecbf95f5a1c870d8afc4a081005ef6b110&path:/frame
+        version: https://codeload.github.com/schemastud/js/tar.gz/55e216ecbf95f5a1c870d8afc4a081005ef6b110#path:/frame(icsqtaqy3haso6zdycqj7xt3re)
       '@schemastud/frame-remote':
-        specifier: github:schemastud/js#ba915f21b56c4aa4adfb90d8a18ad8417742a115&path:/frame-remote
-        version: https://codeload.github.com/schemastud/js/tar.gz/ba915f21b56c4aa4adfb90d8a18ad8417742a115#path:/frame-remote(@preact/signals-core@1.14.4)(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
+        specifier: github:schemastud/js#fba275d206ce6224a824b1f9b17c5bdfaffcb704&path:/frame-remote
+        version: https://codeload.github.com/schemastud/js/tar.gz/fba275d206ce6224a824b1f9b17c5bdfaffcb704#path:/frame-remote(@preact/signals-core@1.14.4)(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
       '@schemastud/mainframe':
-        specifier: github:schemastud/js#8ce718cc476a60245237ff0cdd4db801e0310b83&path:/mainframe
-        version: https://codeload.github.com/schemastud/js/tar.gz/8ce718cc476a60245237ff0cdd4db801e0310b83#path:/mainframe(@preact/signals-core@1.14.4)(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
+        specifier: github:schemastud/js#c0fa2d6e9c94cc4d9350e76c5dc71f7607a2b6b1&path:/mainframe
+        version: https://codeload.github.com/schemastud/js/tar.gz/c0fa2d6e9c94cc4d9350e76c5dc71f7607a2b6b1#path:/mainframe(@preact/signals-core@1.14.4)(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
       '@schemastud/messages':
-        specifier: github:schemastud/js#d512ca82472a09a39370bd0b42606899cdee8003&path:/messages
-        version: https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3)
+        specifier: github:schemastud/js#11040a803685553f7bdf042de7948c963c5c36f5&path:/messages
+        version: https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3)
       '@schemastud/nav':
-        specifier: github:schemastud/js#5bbee2598f45df91b3690f8cbcf5410f79c008a5&path:/nav
-        version: https://codeload.github.com/schemastud/js/tar.gz/5bbee2598f45df91b3690f8cbcf5410f79c008a5#path:/nav(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(react@19.2.8)
+        specifier: github:schemastud/js#94b41b50e10307b38664f61adc0823af6619a95d&path:/nav
+        version: https://codeload.github.com/schemastud/js/tar.gz/94b41b50e10307b38664f61adc0823af6619a95d#path:/nav(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(react@19.2.8)
       '@schemastud/registry':
         specifier: github:schemastud/js#a50cd2805f696b59cbe4882e22df40c7149666e2&path:/registry
         version: https://codeload.github.com/schemastud/js/tar.gz/a50cd2805f696b59cbe4882e22df40c7149666e2#path:/registry
       '@schemastud/seam':
-        specifier: github:schemastud/js#ceaa0076c1e444a311e72bbef0f379e40e91d4fe&path:/seam
-        version: https://codeload.github.com/schemastud/js/tar.gz/ceaa0076c1e444a311e72bbef0f379e40e91d4fe#path:/seam(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
+        specifier: github:schemastud/js#0eca2ac91985dfdc546848870fd0cfb16c54b498&path:/seam
+        version: https://codeload.github.com/schemastud/js/tar.gz/0eca2ac91985dfdc546848870fd0cfb16c54b498#path:/seam(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
       '@schemastud/ui':
-        specifier: github:schemastud/js#85adf3d498a76c2a993cfbbe03281a9225d8b853&path:/ui
-        version: https://codeload.github.com/schemastud/js/tar.gz/85adf3d498a76c2a993cfbbe03281a9225d8b853#path:/ui(bn4fwwcvxz6bbg3ch74tosqpyu)
+        specifier: github:schemastud/js#bfd2360816396f313a5e205759a9c1cf541daa1f&path:/ui
+        version: https://codeload.github.com/schemastud/js/tar.gz/bfd2360816396f313a5e205759a9c1cf541daa1f#path:/ui(whnpitspkbzafkbwummdsqult4)
       '@splicewire/_resources':
         specifier: git+https://github.com/splicewire/_resources.git#33be024a9c5386f0a18bd8f928cc092485a12346
         version: git+https://github.com/splicewire/_resources.git#33be024a9c5386f0a18bd8f928cc092485a12346
       '@splicewire/beam-accounts':
-        specifier: github:splicewire/beam#568060e39b078c2f5fbd7652f54eea2aa7b84162&path:/beam-accounts
-        version: https://codeload.github.com/splicewire/beam/tar.gz/568060e39b078c2f5fbd7652f54eea2aa7b84162#path:/beam-accounts(zxjekiggtu7ky5a6saz5vct4f4)
+        specifier: github:splicewire/beam#7a8641b0e5b94b2afcf5099ba71aa6dfa0717a9b&path:/beam-accounts
+        version: https://codeload.github.com/splicewire/beam/tar.gz/7a8641b0e5b94b2afcf5099ba71aa6dfa0717a9b#path:/beam-accounts(74sfvmcp5hzjvlml3nq3b3uy44)
       '@splicewire/beam-agreements':
-        specifier: github:splicewire/beam#7cfee94ffd6d6744d86be09812104311bba828a1&path:/beam-agreements
-        version: https://codeload.github.com/splicewire/beam/tar.gz/7cfee94ffd6d6744d86be09812104311bba828a1#path:/beam-agreements(6ggqcce2g4jhch435z42xgijbm)
+        specifier: github:splicewire/beam#61853992f1d5ff90a29d2a52c37e518e476090ab&path:/beam-agreements
+        version: https://codeload.github.com/splicewire/beam/tar.gz/61853992f1d5ff90a29d2a52c37e518e476090ab#path:/beam-agreements(l6p7soy36pytgjykh6phgn4qju)
       '@splicewire/beam-docs':
-        specifier: github:splicewire/beam#6ed20f90d4b047cf1327f8e606934e4424b6ce86&path:/beam-docs
-        version: https://codeload.github.com/splicewire/beam/tar.gz/6ed20f90d4b047cf1327f8e606934e4424b6ce86#path:/beam-docs(vmhc7itlvxbuhoutshtcvbfmni)
+        specifier: github:splicewire/beam#8ce3bdc453a71c57aa888e8d7753eeedd61579ee&path:/beam-docs
+        version: https://codeload.github.com/splicewire/beam/tar.gz/8ce3bdc453a71c57aa888e8d7753eeedd61579ee#path:/beam-docs(fsygvufzhsgpwjaovhdjwpfcou)
       '@splicewire/beam-inertia':
-        specifier: github:splicewire/beam#241fb706b9b66219bf9a1c2829b2ed39ac7b6247&path:/beam-inertia
-        version: https://codeload.github.com/splicewire/beam/tar.gz/241fb706b9b66219bf9a1c2829b2ed39ac7b6247#path:/beam-inertia(uvzjfaz6f3jk7jjqzqq5j7zosa)
+        specifier: github:splicewire/beam#a3a3bf67ccbede3b7abb40977937d4d747ba86f8&path:/beam-inertia
+        version: https://codeload.github.com/splicewire/beam/tar.gz/a3a3bf67ccbede3b7abb40977937d4d747ba86f8#path:/beam-inertia(xeh7nqp5rqfjln6oekp6hijit4)
       '@splicewire/beam-intake':
-        specifier: github:splicewire/beam#edbd80484306194f408e4da17c56d92fc69a1260&path:/beam-intake
-        version: https://codeload.github.com/splicewire/beam/tar.gz/edbd80484306194f408e4da17c56d92fc69a1260#path:/beam-intake(dl452tyhfunjnunuw5w6vqs3wy)
+        specifier: github:splicewire/beam#bed8abeeb070b50e2a7588158ef4c93515a59f34&path:/beam-intake
+        version: https://codeload.github.com/splicewire/beam/tar.gz/bed8abeeb070b50e2a7588158ef4c93515a59f34#path:/beam-intake(anqh4oo5cfnrz4o4vsobvtm23i)
       '@splicewire/beam-mainframe':
-        specifier: github:splicewire/beam#f2c38346cc1d23fb621bdfdb5a625b17a92c2126&path:/beam-mainframe
-        version: https://codeload.github.com/splicewire/beam/tar.gz/f2c38346cc1d23fb621bdfdb5a625b17a92c2126#path:/beam-mainframe(@preact/signals-core@1.14.4)(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
+        specifier: github:splicewire/beam#7f20efb9dd2cfd7c7f9b9d23534850f59db94fe5&path:/beam-mainframe
+        version: https://codeload.github.com/splicewire/beam/tar.gz/7f20efb9dd2cfd7c7f9b9d23534850f59db94fe5#path:/beam-mainframe(@preact/signals-core@1.14.4)(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
       '@splicewire/beam-mdx':
-        specifier: github:splicewire/beam#bd2b64e845a919952e57e31843fcc5cbb4ca3f12&path:/beam-mdx
-        version: https://codeload.github.com/splicewire/beam/tar.gz/bd2b64e845a919952e57e31843fcc5cbb4ca3f12#path:/beam-mdx(@inertiajs/react@3.6.1(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(@mdx-js/mdx@3.1.1)(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@splicewire/beam-ux@https://codeload.github.com/splicewire/beam/tar.gz/50bb34055ea28f33e62de86164b4c1d737a637b0#path:/beam-ux(gu5ytslqehpba2zlhubrprtabu))(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
+        specifier: github:splicewire/beam#e81c33f73c62376aaeae165f2c9c2abca2e51d40&path:/beam-mdx
+        version: https://codeload.github.com/splicewire/beam/tar.gz/e81c33f73c62376aaeae165f2c9c2abca2e51d40#path:/beam-mdx(@inertiajs/react@3.6.1(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(@mdx-js/mdx@3.1.1)(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(@splicewire/beam-ux@https://codeload.github.com/splicewire/beam/tar.gz/ba19f048757303112aa6d4e55868251a2208a1e1#path:/beam-ux(jkjurri34iznbg2l6c7pr5rsnu))(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
       '@splicewire/beam-resources':
         specifier: github:splicewire/beam#d4c60c05cf9658febc401d1634c2a6c9fb917516&path:/beam-resources
         version: https://codeload.github.com/splicewire/beam/tar.gz/d4c60c05cf9658febc401d1634c2a6c9fb917516#path:/beam-resources
       '@splicewire/beam-ux':
-        specifier: github:splicewire/beam#50bb34055ea28f33e62de86164b4c1d737a637b0&path:/beam-ux
-        version: https://codeload.github.com/splicewire/beam/tar.gz/50bb34055ea28f33e62de86164b4c1d737a637b0#path:/beam-ux(gu5ytslqehpba2zlhubrprtabu)
+        specifier: github:splicewire/beam#ba19f048757303112aa6d4e55868251a2208a1e1&path:/beam-ux
+        version: https://codeload.github.com/splicewire/beam/tar.gz/ba19f048757303112aa6d4e55868251a2208a1e1#path:/beam-ux(jkjurri34iznbg2l6c7pr5rsnu)
       '@splicewire/beam-ux-prototype':
-        specifier: github:splicewire/beam#7d7874ff78ba82e0b2e1e838a001c585c5e28137&path:/beam-ux-prototype
-        version: https://codeload.github.com/splicewire/beam/tar.gz/7d7874ff78ba82e0b2e1e838a001c585c5e28137#path:/beam-ux-prototype(@schemastud/ui@https://codeload.github.com/schemastud/js/tar.gz/85adf3d498a76c2a993cfbbe03281a9225d8b853#path:/ui(bn4fwwcvxz6bbg3ch74tosqpyu))(lucide-react@0.475.0(react@19.2.8))(react-router@7.18.2(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(react@19.2.8)
+        specifier: github:splicewire/beam#e6ae9532f1afb4ef7d425df2f28735bad7c0485c&path:/beam-ux-prototype
+        version: https://codeload.github.com/splicewire/beam/tar.gz/e6ae9532f1afb4ef7d425df2f28735bad7c0485c#path:/beam-ux-prototype(@schemastud/ui@https://codeload.github.com/schemastud/js/tar.gz/bfd2360816396f313a5e205759a9c1cf541daa1f#path:/ui(whnpitspkbzafkbwummdsqult4))(lucide-react@0.475.0(react@19.2.8))(react-router@7.18.2(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(react@19.2.8)
       '@splicewire/beam-workflows':
-        specifier: github:splicewire/beam#a54faa640c60700100ab2e77414132d87f2bc03c&path:/beam-workflows
-        version: https://codeload.github.com/splicewire/beam/tar.gz/a54faa640c60700100ab2e77414132d87f2bc03c#path:/beam-workflows(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(@schemastud/ui@https://codeload.github.com/schemastud/js/tar.gz/85adf3d498a76c2a993cfbbe03281a9225d8b853#path:/ui(bn4fwwcvxz6bbg3ch74tosqpyu))(@tanstack/react-query@5.101.4(react@19.2.8))(@xyflow/react@12.12.1(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(immer@9.0.21)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(lucide-react@0.475.0(react@19.2.8))(react@19.2.8)
+        specifier: github:splicewire/beam#ca6113268f67549efda740d1319260331562cfb1&path:/beam-workflows
+        version: https://codeload.github.com/splicewire/beam/tar.gz/ca6113268f67549efda740d1319260331562cfb1#path:/beam-workflows(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(@schemastud/ui@https://codeload.github.com/schemastud/js/tar.gz/bfd2360816396f313a5e205759a9c1cf541daa1f#path:/ui(whnpitspkbzafkbwummdsqult4))(@tanstack/react-query@5.101.4(react@19.2.8))(@xyflow/react@12.12.1(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(immer@9.0.21)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(lucide-react@0.475.0(react@19.2.8))(react@19.2.8)
       '@tailwindcss/vite':
         specifier: ^4.1.11
         version: 4.3.3(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
@@ -1832,14 +1832,14 @@ packages:
   '@scarf/scarf@1.4.0':
     resolution: {integrity: sha512-xxeapPiUXdZAE3che6f3xogoJPeZgig6omHEy1rIY5WVsB3H2BHNnZH+gHG6x91SCWyQCzWGsuL2Hh3ClO5/qQ==}
 
-  '@schemastud/blockdoc@https://codeload.github.com/schemastud/js/tar.gz/2d3a1a1af7635e75eb6c8ea0b734e909e70ef326#path:/blockdoc':
-    resolution: {path: /blockdoc, tarball: https://codeload.github.com/schemastud/js/tar.gz/2d3a1a1af7635e75eb6c8ea0b734e909e70ef326}
-    version: 0.3.0
+  '@schemastud/blockdoc@https://codeload.github.com/schemastud/js/tar.gz/189e6fdbcb2e69d52962573916f76e9dcaa0dcd5#path:/blockdoc':
+    resolution: {path: /blockdoc, tarball: https://codeload.github.com/schemastud/js/tar.gz/189e6fdbcb2e69d52962573916f76e9dcaa0dcd5}
+    version: 0.3.2
     peerDependencies:
       '@rjsf/core': ^6.0.0
       '@rjsf/utils': ^6.0.0
       '@schemastud/messages': '>=0.1.0 <1'
-      '@schemastud/seam': ^0.2.0 || ^0.3.0 || ^0.4.0 || ^0.5.0
+      '@schemastud/seam': ^0.2.0 || ^0.3.0 || ^0.4.0 || ^0.5.0 || ^0.5.1 || ^0.6.0
       react: '>=18'
       react-dom: '>=18'
     peerDependenciesMeta:
@@ -1854,13 +1854,13 @@ packages:
       react-dom:
         optional: true
 
-  '@schemastud/chat@https://codeload.github.com/schemastud/js/tar.gz/9155a99b2b6b6f5ead0d412a7b2e4eb819b67e69#path:/chat':
-    resolution: {path: /chat, tarball: https://codeload.github.com/schemastud/js/tar.gz/9155a99b2b6b6f5ead0d412a7b2e4eb819b67e69}
-    version: 0.2.5
+  '@schemastud/chat@https://codeload.github.com/schemastud/js/tar.gz/add66ab4f6e7a6736bf37773c8135e6ebe1328ef#path:/chat':
+    resolution: {path: /chat, tarball: https://codeload.github.com/schemastud/js/tar.gz/add66ab4f6e7a6736bf37773c8135e6ebe1328ef}
+    version: 0.2.7
     peerDependencies:
       '@schemastud/blockdoc': ^0.1.0 || ^0.2.0 || ^0.3.0
       '@schemastud/messages': '>=0.1.0 <1'
-      '@schemastud/seam': ^0.2.0 || ^0.3.0 || ^0.4.0 || ^0.5.0
+      '@schemastud/seam': ^0.2.0 || ^0.3.0 || ^0.4.0 || ^0.5.0 || ^0.6.0
       react: '>=18'
       react-dom: '>=18'
     peerDependenciesMeta:
@@ -1873,16 +1873,16 @@ packages:
       react-dom:
         optional: true
 
-  '@schemastud/combobox@https://codeload.github.com/schemastud/js/tar.gz/9d4997753a6c0a241534453cffdc0ee00c494077#path:/combobox':
-    resolution: {path: /combobox, tarball: https://codeload.github.com/schemastud/js/tar.gz/9d4997753a6c0a241534453cffdc0ee00c494077}
-    version: 0.2.2
+  '@schemastud/combobox@https://codeload.github.com/schemastud/js/tar.gz/a0d285113e3dc8c3e757392466ec019838d7f90b#path:/combobox':
+    resolution: {path: /combobox, tarball: https://codeload.github.com/schemastud/js/tar.gz/a0d285113e3dc8c3e757392466ec019838d7f90b}
+    version: 0.2.4
     peerDependencies:
       '@schemastud/messages': '>=0.1.0 <1'
       react: '>=18'
 
-  '@schemastud/facets@https://codeload.github.com/schemastud/js/tar.gz/4414044f4b3297a84b1eb158be39236ce966fa17#path:/facets':
-    resolution: {path: /facets, tarball: https://codeload.github.com/schemastud/js/tar.gz/4414044f4b3297a84b1eb158be39236ce966fa17}
-    version: 0.3.2
+  '@schemastud/facets@https://codeload.github.com/schemastud/js/tar.gz/0ab74e7b908e9068bf1ad0ee2ea18318bc31b378#path:/facets':
+    resolution: {path: /facets, tarball: https://codeload.github.com/schemastud/js/tar.gz/0ab74e7b908e9068bf1ad0ee2ea18318bc31b378}
+    version: 0.3.4
     peerDependencies:
       '@schemastud/combobox': ^0.2.0
       '@schemastud/messages': '>=0.1.0 <1'
@@ -1890,9 +1890,9 @@ packages:
       lucide-react: '>=0.4.0'
       react: '>=18'
 
-  '@schemastud/frame-remote@https://codeload.github.com/schemastud/js/tar.gz/ba915f21b56c4aa4adfb90d8a18ad8417742a115#path:/frame-remote':
-    resolution: {path: /frame-remote, tarball: https://codeload.github.com/schemastud/js/tar.gz/ba915f21b56c4aa4adfb90d8a18ad8417742a115}
-    version: 0.3.2
+  '@schemastud/frame-remote@https://codeload.github.com/schemastud/js/tar.gz/fba275d206ce6224a824b1f9b17c5bdfaffcb704#path:/frame-remote':
+    resolution: {path: /frame-remote, tarball: https://codeload.github.com/schemastud/js/tar.gz/fba275d206ce6224a824b1f9b17c5bdfaffcb704}
+    version: 0.3.4
     peerDependencies:
       '@schemastud/messages': '>=0.1.0 <1'
       react: '>=18'
@@ -1903,9 +1903,9 @@ packages:
       react-dom:
         optional: true
 
-  '@schemastud/frame@https://codeload.github.com/schemastud/js/tar.gz/c84b1a8a77cdb0a0ff6f2dabb6414b511ea1831c#path:/frame':
-    resolution: {path: /frame, tarball: https://codeload.github.com/schemastud/js/tar.gz/c84b1a8a77cdb0a0ff6f2dabb6414b511ea1831c}
-    version: 0.9.0
+  '@schemastud/frame@https://codeload.github.com/schemastud/js/tar.gz/55e216ecbf95f5a1c870d8afc4a081005ef6b110#path:/frame':
+    resolution: {path: /frame, tarball: https://codeload.github.com/schemastud/js/tar.gz/55e216ecbf95f5a1c870d8afc4a081005ef6b110}
+    version: 0.12.0
     hasBin: true
     peerDependencies:
       '@rjsf/core': ~6.6.2 || ~6.7.x
@@ -1920,16 +1920,16 @@ packages:
       react-dom: '>=18'
       zustand: '>=4'
 
-  '@schemastud/mainframe@https://codeload.github.com/schemastud/js/tar.gz/8ce718cc476a60245237ff0cdd4db801e0310b83#path:/mainframe':
-    resolution: {path: /mainframe, tarball: https://codeload.github.com/schemastud/js/tar.gz/8ce718cc476a60245237ff0cdd4db801e0310b83}
-    version: 0.2.0
+  '@schemastud/mainframe@https://codeload.github.com/schemastud/js/tar.gz/c0fa2d6e9c94cc4d9350e76c5dc71f7607a2b6b1#path:/mainframe':
+    resolution: {path: /mainframe, tarball: https://codeload.github.com/schemastud/js/tar.gz/c0fa2d6e9c94cc4d9350e76c5dc71f7607a2b6b1}
+    version: 0.2.2
     peerDependencies:
       '@schemastud/messages': '>=0.1.0 <1'
       react: '>=18'
 
-  '@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages':
-    resolution: {path: /messages, tarball: https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003}
-    version: 0.1.0
+  '@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages':
+    resolution: {path: /messages, tarball: https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5}
+    version: 0.2.3
     hasBin: true
     peerDependencies:
       react: '>=18'
@@ -1940,9 +1940,9 @@ packages:
       typescript:
         optional: true
 
-  '@schemastud/nav@https://codeload.github.com/schemastud/js/tar.gz/5bbee2598f45df91b3690f8cbcf5410f79c008a5#path:/nav':
-    resolution: {path: /nav, tarball: https://codeload.github.com/schemastud/js/tar.gz/5bbee2598f45df91b3690f8cbcf5410f79c008a5}
-    version: 0.1.3
+  '@schemastud/nav@https://codeload.github.com/schemastud/js/tar.gz/94b41b50e10307b38664f61adc0823af6619a95d#path:/nav':
+    resolution: {path: /nav, tarball: https://codeload.github.com/schemastud/js/tar.gz/94b41b50e10307b38664f61adc0823af6619a95d}
+    version: 0.3.0
     peerDependencies:
       '@schemastud/messages': '>=0.1.0 <1'
       react: '>=18'
@@ -1951,14 +1951,14 @@ packages:
     resolution: {path: /registry, tarball: https://codeload.github.com/schemastud/js/tar.gz/a50cd2805f696b59cbe4882e22df40c7149666e2}
     version: 0.1.0
 
-  '@schemastud/seam@https://codeload.github.com/schemastud/js/tar.gz/ceaa0076c1e444a311e72bbef0f379e40e91d4fe#path:/seam':
-    resolution: {path: /seam, tarball: https://codeload.github.com/schemastud/js/tar.gz/ceaa0076c1e444a311e72bbef0f379e40e91d4fe}
-    version: 0.5.3
+  '@schemastud/seam@https://codeload.github.com/schemastud/js/tar.gz/0eca2ac91985dfdc546848870fd0cfb16c54b498#path:/seam':
+    resolution: {path: /seam, tarball: https://codeload.github.com/schemastud/js/tar.gz/0eca2ac91985dfdc546848870fd0cfb16c54b498}
+    version: 0.5.5
     peerDependencies:
-      '@rjsf/core': ~6.6.2
-      '@rjsf/shadcn': ~6.6.2
-      '@rjsf/utils': ~6.6.2
-      '@rjsf/validator-ajv8': ~6.6.2
+      '@rjsf/core': ~6.6.2 || ~6.7.x
+      '@rjsf/shadcn': ~6.6.2 || ~6.7.x
+      '@rjsf/utils': ~6.6.2 || ~6.7.x
+      '@rjsf/validator-ajv8': ~6.6.2 || ~6.7.x
       '@schemastud/messages': '>=0.1.0 <1'
       ajv: ^8.12.0
       react: '>=18'
@@ -1967,10 +1967,11 @@ packages:
       vite:
         optional: true
 
-  '@schemastud/ui@https://codeload.github.com/schemastud/js/tar.gz/85adf3d498a76c2a993cfbbe03281a9225d8b853#path:/ui':
-    resolution: {path: /ui, tarball: https://codeload.github.com/schemastud/js/tar.gz/85adf3d498a76c2a993cfbbe03281a9225d8b853}
-    version: 0.3.2
+  '@schemastud/ui@https://codeload.github.com/schemastud/js/tar.gz/bfd2360816396f313a5e205759a9c1cf541daa1f#path:/ui':
+    resolution: {path: /ui, tarball: https://codeload.github.com/schemastud/js/tar.gz/bfd2360816396f313a5e205759a9c1cf541daa1f}
+    version: 0.5.1
     peerDependencies:
+      '@dnd-kit/core': ^6.3.0
       '@radix-ui/react-dialog': ^1.1.0
       '@radix-ui/react-select': ^2.3.3
       '@radix-ui/react-separator': ^1.1.0
@@ -1982,6 +1983,9 @@ packages:
       lucide-react: '>=0.4.0'
       react: '>=18'
       react-dom: '>=18'
+    peerDependenciesMeta:
+      '@dnd-kit/core':
+        optional: true
 
   '@shikijs/core@4.6.0':
     resolution: {integrity: sha512-bfd4OKgvoyXYiYmMRuleA656P4V7M/Du9lcTl38Ngm6KszMj7bq4J1IGZwSYR4c95Tv5UQALtYNWUwaI9UT3xw==}
@@ -2021,17 +2025,17 @@ packages:
     resolution: {commit: 33be024a9c5386f0a18bd8f928cc092485a12346, repo: https://github.com/splicewire/_resources.git, type: git}
     version: 0.5.0
 
-  '@splicewire/beam-accounts@https://codeload.github.com/splicewire/beam/tar.gz/568060e39b078c2f5fbd7652f54eea2aa7b84162#path:/beam-accounts':
-    resolution: {path: /beam-accounts, tarball: https://codeload.github.com/splicewire/beam/tar.gz/568060e39b078c2f5fbd7652f54eea2aa7b84162}
-    version: 0.7.0
+  '@splicewire/beam-accounts@https://codeload.github.com/splicewire/beam/tar.gz/7a8641b0e5b94b2afcf5099ba71aa6dfa0717a9b#path:/beam-accounts':
+    resolution: {path: /beam-accounts, tarball: https://codeload.github.com/splicewire/beam/tar.gz/7a8641b0e5b94b2afcf5099ba71aa6dfa0717a9b}
+    version: 0.8.2
     peerDependencies:
       '@schemastud/combobox': '>=0.1.0'
       '@schemastud/frame': '*'
       '@schemastud/messages': ^0.1.0 || ^0.2.0
       '@schemastud/seam': '>=0.2.2'
-      '@schemastud/ui': ^0.1.2 || ^0.2.0 || ^0.3.0
+      '@schemastud/ui': ^0.1.2 || ^0.2.0 || ^0.3.0 || ^0.4.0 || ^0.5.0
       '@splicewire/beam-agreements': '*'
-      '@splicewire/beam-ux': ^0.6.0 || ^0.7.0 || ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^0.14.0 || ^0.15.0 || ^0.16.0 || ^0.17.0 || ^0.18.0
+      '@splicewire/beam-ux': ^0.6.0 || ^0.7.0 || ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^0.14.0 || ^0.15.0 || ^0.16.0 || ^0.17.0 || ^0.18.0 || ^0.19.0
       '@tanstack/react-query': '>=5'
       '@tanstack/react-table': '>=8'
       lucide-react: '>=0.400.0'
@@ -2040,23 +2044,24 @@ packages:
       '@splicewire/beam-agreements':
         optional: true
 
-  '@splicewire/beam-agreements@https://codeload.github.com/splicewire/beam/tar.gz/7cfee94ffd6d6744d86be09812104311bba828a1#path:/beam-agreements':
-    resolution: {path: /beam-agreements, tarball: https://codeload.github.com/splicewire/beam/tar.gz/7cfee94ffd6d6744d86be09812104311bba828a1}
-    version: 0.2.3
+  '@splicewire/beam-agreements@https://codeload.github.com/splicewire/beam/tar.gz/61853992f1d5ff90a29d2a52c37e518e476090ab#path:/beam-agreements':
+    resolution: {path: /beam-agreements, tarball: https://codeload.github.com/splicewire/beam/tar.gz/61853992f1d5ff90a29d2a52c37e518e476090ab}
+    version: 0.4.3
     peerDependencies:
       '@schemastud/frame': '*'
       '@schemastud/seam': '*'
       '@tanstack/react-query': '>=5'
       react: '>=18'
 
-  '@splicewire/beam-docs@https://codeload.github.com/splicewire/beam/tar.gz/6ed20f90d4b047cf1327f8e606934e4424b6ce86#path:/beam-docs':
-    resolution: {path: /beam-docs, tarball: https://codeload.github.com/splicewire/beam/tar.gz/6ed20f90d4b047cf1327f8e606934e4424b6ce86}
-    version: 0.6.7
+  '@splicewire/beam-docs@https://codeload.github.com/splicewire/beam/tar.gz/8ce3bdc453a71c57aa888e8d7753eeedd61579ee#path:/beam-docs':
+    resolution: {path: /beam-docs, tarball: https://codeload.github.com/splicewire/beam/tar.gz/8ce3bdc453a71c57aa888e8d7753eeedd61579ee}
+    version: 0.6.10
     peerDependencies:
       '@inertiajs/react': '>=2'
       '@rjsf/utils': '>=6'
       '@schemastud/combobox': '*'
       '@schemastud/frame': '*'
+      '@schemastud/messages': ^0.1.0 || ^0.2.0
       '@schemastud/nav': '*'
       '@schemastud/seam': '*'
       '@splicewire/beam-mdx': '*'
@@ -2067,9 +2072,9 @@ packages:
       '@inertiajs/react':
         optional: true
 
-  '@splicewire/beam-inertia@https://codeload.github.com/splicewire/beam/tar.gz/241fb706b9b66219bf9a1c2829b2ed39ac7b6247#path:/beam-inertia':
-    resolution: {path: /beam-inertia, tarball: https://codeload.github.com/splicewire/beam/tar.gz/241fb706b9b66219bf9a1c2829b2ed39ac7b6247}
-    version: 0.11.3
+  '@splicewire/beam-inertia@https://codeload.github.com/splicewire/beam/tar.gz/a3a3bf67ccbede3b7abb40977937d4d747ba86f8#path:/beam-inertia':
+    resolution: {path: /beam-inertia, tarball: https://codeload.github.com/splicewire/beam/tar.gz/a3a3bf67ccbede3b7abb40977937d4d747ba86f8}
+    version: 0.11.8
     peerDependencies:
       '@inertiajs/core': ^3.5.0
       '@inertiajs/react': ^3.5.0
@@ -2087,14 +2092,14 @@ packages:
       '@radix-ui/react-toggle': ^1.1.2
       '@radix-ui/react-toggle-group': ^1.1.2
       '@radix-ui/react-tooltip': ^1.1.8
-      '@schemastud/frame': ^0.2.2 || ^0.3.0 || ^0.4.0 || ^0.5.0 || ^0.7.0 || ^0.8.0 || ^0.9.0 || ^0.10.0
+      '@schemastud/frame': ^0.2.2 || ^0.3.0 || ^0.4.0 || ^0.5.0 || ^0.7.0 || ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0
       '@schemastud/mainframe': 0.1.0 || ^0.1.0 || ^0.2.0
       '@schemastud/messages': ^0.1.0 || ^0.2.0
       '@schemastud/seam': 0.2.2 || ^0.3.0 || ^0.4.0 || ^0.5.0
-      '@schemastud/ui': ^0.1.2 || ^0.2.0 || ^0.3.0
-      '@splicewire/beam-accounts': ^0.3.0 || ^0.4.0 || ^0.5.0 || ^0.6.0 || ^0.7.0
+      '@schemastud/ui': ^0.1.2 || ^0.2.0 || ^0.3.0 || ^0.4.0 || ^0.5.0
+      '@splicewire/beam-accounts': ^0.3.0 || ^0.4.0 || ^0.5.0 || ^0.6.0 || ^0.7.0 || ^0.8.0
       '@splicewire/beam-mainframe': ^0.1.0 || 0.1.1 || ^0.2.0
-      '@splicewire/beam-ux': ^0.7.0 || ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^0.14.0 || ^0.16.0 || ^0.17.0 || ^0.18.0
+      '@splicewire/beam-ux': ^0.7.0 || ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^0.14.0 || ^0.16.0 || ^0.17.0 || ^0.18.0 || ^0.19.0
       '@tanstack/react-query': ^5.0.0
       class-variance-authority: ^0.7.1
       clsx: ^2.1.1
@@ -2105,25 +2110,27 @@ packages:
       sonner: ^2.0.0
       tailwind-merge: ^3.0.1
 
-  '@splicewire/beam-intake@https://codeload.github.com/splicewire/beam/tar.gz/edbd80484306194f408e4da17c56d92fc69a1260#path:/beam-intake':
-    resolution: {path: /beam-intake, tarball: https://codeload.github.com/splicewire/beam/tar.gz/edbd80484306194f408e4da17c56d92fc69a1260}
-    version: 0.4.9
+  '@splicewire/beam-intake@https://codeload.github.com/splicewire/beam/tar.gz/bed8abeeb070b50e2a7588158ef4c93515a59f34#path:/beam-intake':
+    resolution: {path: /beam-intake, tarball: https://codeload.github.com/splicewire/beam/tar.gz/bed8abeeb070b50e2a7588158ef4c93515a59f34}
+    version: 0.4.12
     peerDependencies:
       '@schemastud/frame': '*'
+      '@schemastud/messages': ^0.1.0 || ^0.2.0
       '@schemastud/seam': '*'
       '@schemastud/ui': '*'
       '@tanstack/react-query': '>=5'
       react: '>=18'
 
-  '@splicewire/beam-mainframe@https://codeload.github.com/splicewire/beam/tar.gz/f2c38346cc1d23fb621bdfdb5a625b17a92c2126#path:/beam-mainframe':
-    resolution: {path: /beam-mainframe, tarball: https://codeload.github.com/splicewire/beam/tar.gz/f2c38346cc1d23fb621bdfdb5a625b17a92c2126}
-    version: 0.2.2
+  '@splicewire/beam-mainframe@https://codeload.github.com/splicewire/beam/tar.gz/7f20efb9dd2cfd7c7f9b9d23534850f59db94fe5#path:/beam-mainframe':
+    resolution: {path: /beam-mainframe, tarball: https://codeload.github.com/splicewire/beam/tar.gz/7f20efb9dd2cfd7c7f9b9d23534850f59db94fe5}
+    version: 0.2.4
     peerDependencies:
+      '@schemastud/messages': ^0.1.0 || ^0.2.0
       react: '>=18'
 
-  '@splicewire/beam-mdx@https://codeload.github.com/splicewire/beam/tar.gz/bd2b64e845a919952e57e31843fcc5cbb4ca3f12#path:/beam-mdx':
-    resolution: {path: /beam-mdx, tarball: https://codeload.github.com/splicewire/beam/tar.gz/bd2b64e845a919952e57e31843fcc5cbb4ca3f12}
-    version: 0.2.15
+  '@splicewire/beam-mdx@https://codeload.github.com/splicewire/beam/tar.gz/e81c33f73c62376aaeae165f2c9c2abca2e51d40#path:/beam-mdx':
+    resolution: {path: /beam-mdx, tarball: https://codeload.github.com/splicewire/beam/tar.gz/e81c33f73c62376aaeae165f2c9c2abca2e51d40}
+    version: 0.2.18
     peerDependencies:
       '@inertiajs/react': '>=2'
       '@mdx-js/mdx': ^3
@@ -2133,7 +2140,8 @@ packages:
       '@rjsf/shadcn': ^6
       '@rjsf/utils': ^6
       '@rjsf/validator-ajv8': ^6
-      '@splicewire/beam-ux': '>=0.9.0 <0.12.0 || ^0.12.0 || ^0.13.0 || ^0.14.0 || ^0.15.0 || ^0.16.0 || ^0.17.0 || ^0.18.0'
+      '@schemastud/messages': ^0.1.0 || ^0.2.0
+      '@splicewire/beam-ux': '>=0.9.0 <0.12.0 || ^0.12.0 || ^0.13.0 || ^0.14.0 || ^0.15.0 || ^0.16.0 || ^0.17.0 || ^0.18.0 || ^0.19.0'
       react: '>=18'
       remark-frontmatter: ^5
       remark-mdx-frontmatter: ^5
@@ -2166,9 +2174,9 @@ packages:
     resolution: {path: /beam-resources, tarball: https://codeload.github.com/splicewire/beam/tar.gz/d4c60c05cf9658febc401d1634c2a6c9fb917516}
     version: 0.9.0
 
-  '@splicewire/beam-ux-prototype@https://codeload.github.com/splicewire/beam/tar.gz/7d7874ff78ba82e0b2e1e838a001c585c5e28137#path:/beam-ux-prototype':
-    resolution: {path: /beam-ux-prototype, tarball: https://codeload.github.com/splicewire/beam/tar.gz/7d7874ff78ba82e0b2e1e838a001c585c5e28137}
-    version: 0.1.6
+  '@splicewire/beam-ux-prototype@https://codeload.github.com/splicewire/beam/tar.gz/e6ae9532f1afb4ef7d425df2f28735bad7c0485c#path:/beam-ux-prototype':
+    resolution: {path: /beam-ux-prototype, tarball: https://codeload.github.com/splicewire/beam/tar.gz/e6ae9532f1afb4ef7d425df2f28735bad7c0485c}
+    version: 0.1.9
     hasBin: true
     peerDependencies:
       '@schemastud/ui': '*'
@@ -2176,9 +2184,9 @@ packages:
       react: '>=18'
       react-router: '>=7'
 
-  '@splicewire/beam-ux@https://codeload.github.com/splicewire/beam/tar.gz/50bb34055ea28f33e62de86164b4c1d737a637b0#path:/beam-ux':
-    resolution: {path: /beam-ux, tarball: https://codeload.github.com/splicewire/beam/tar.gz/50bb34055ea28f33e62de86164b4c1d737a637b0}
-    version: 0.18.2
+  '@splicewire/beam-ux@https://codeload.github.com/splicewire/beam/tar.gz/ba19f048757303112aa6d4e55868251a2208a1e1#path:/beam-ux':
+    resolution: {path: /beam-ux, tarball: https://codeload.github.com/splicewire/beam/tar.gz/ba19f048757303112aa6d4e55868251a2208a1e1}
+    version: 0.19.2
     hasBin: true
     peerDependencies:
       '@inertiajs/react': '>=2'
@@ -2194,7 +2202,7 @@ packages:
       '@schemastud/registry': '*'
       '@schemastud/seam': '*'
       '@schemastud/ui': '*'
-      '@splicewire/beam-workflows': ^0.1.0 || ^0.2.0 || ^0.3.0 || ^0.4.0
+      '@splicewire/beam-workflows': ^0.1.0 || ^0.2.0 || ^0.3.0 || ^0.4.0 || ^0.5.0
       '@tanstack/react-query': '>=5'
       lucide-react: '>=0.400.0'
       react: '>=18'
@@ -2205,16 +2213,20 @@ packages:
       '@schemastud/mainframe':
         optional: true
 
-  '@splicewire/beam-workflows@https://codeload.github.com/splicewire/beam/tar.gz/a54faa640c60700100ab2e77414132d87f2bc03c#path:/beam-workflows':
-    resolution: {path: /beam-workflows, tarball: https://codeload.github.com/splicewire/beam/tar.gz/a54faa640c60700100ab2e77414132d87f2bc03c}
-    version: 0.4.4
+  '@splicewire/beam-workflows@https://codeload.github.com/splicewire/beam/tar.gz/ca6113268f67549efda740d1319260331562cfb1#path:/beam-workflows':
+    resolution: {path: /beam-workflows, tarball: https://codeload.github.com/splicewire/beam/tar.gz/ca6113268f67549efda740d1319260331562cfb1}
+    version: 0.5.2
     peerDependencies:
+      '@dnd-kit/core': ^6.3.0
       '@schemastud/messages': ^0.1.0 || ^0.2.0
       '@schemastud/ui': '*'
       '@tanstack/react-query': '>=5'
       '@xyflow/react': '>=12'
       lucide-react: '>=0.400.0'
       react: '>=18'
+    peerDependenciesMeta:
+      '@dnd-kit/core':
+        optional: true
 
   '@stoplight/better-ajv-errors@1.0.3':
     resolution: {integrity: sha512-0p9uXkuB22qGdNfy3VeEhxkU5uwvp/KrBTAbrLBURv6ilxIVwanKwjMc41lQfIVgPGcOkmLbTolfFrSsueu7zA==}
@@ -7546,9 +7558,9 @@ snapshots:
 
   '@scarf/scarf@1.4.0': {}
 
-  '@schemastud/blockdoc@https://codeload.github.com/schemastud/js/tar.gz/2d3a1a1af7635e75eb6c8ea0b734e909e70ef326#path:/blockdoc(7q3ivawqsp66dc272adkzydtca)':
+  '@schemastud/blockdoc@https://codeload.github.com/schemastud/js/tar.gz/189e6fdbcb2e69d52962573916f76e9dcaa0dcd5#path:/blockdoc(5qrdeajtfrfhc6kbwn7vndojse)':
     dependencies:
-      '@schemastud/messages': https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3)
+      '@schemastud/messages': https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3)
       '@schemastud/registry': https://codeload.github.com/schemastud/js/tar.gz/a50cd2805f696b59cbe4882e22df40c7149666e2#path:/registry
       '@tiptap/core': 3.32.0(@tiptap/pm@3.32.0)
       '@tiptap/extension-bubble-menu': 3.32.0(@tiptap/core@3.32.0(@tiptap/pm@3.32.0))(@tiptap/pm@3.32.0)
@@ -7559,7 +7571,7 @@ snapshots:
     optionalDependencies:
       '@rjsf/core': 6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3))
       '@rjsf/utils': 6.7.1(react@19.2.8)
-      '@schemastud/seam': https://codeload.github.com/schemastud/js/tar.gz/ceaa0076c1e444a311e72bbef0f379e40e91d4fe#path:/seam(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
+      '@schemastud/seam': https://codeload.github.com/schemastud/js/tar.gz/0eca2ac91985dfdc546848870fd0cfb16c54b498#path:/seam(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
       react: 19.2.8
       react-dom: 19.2.8(react@19.2.8)
     transitivePeerDependencies:
@@ -7567,33 +7579,33 @@ snapshots:
       - '@types/react'
       - '@types/react-dom'
 
-  '@schemastud/chat@https://codeload.github.com/schemastud/js/tar.gz/9155a99b2b6b6f5ead0d412a7b2e4eb819b67e69#path:/chat(bif6h2wsj2jj3uwhpuhqnbl7my)':
+  '@schemastud/chat@https://codeload.github.com/schemastud/js/tar.gz/add66ab4f6e7a6736bf37773c8135e6ebe1328ef#path:/chat(7wn5wr5qqiib5vp54syr3n3rn4)':
     dependencies:
-      '@schemastud/messages': https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3)
+      '@schemastud/messages': https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3)
     optionalDependencies:
-      '@schemastud/blockdoc': https://codeload.github.com/schemastud/js/tar.gz/2d3a1a1af7635e75eb6c8ea0b734e909e70ef326#path:/blockdoc(7q3ivawqsp66dc272adkzydtca)
-      '@schemastud/seam': https://codeload.github.com/schemastud/js/tar.gz/ceaa0076c1e444a311e72bbef0f379e40e91d4fe#path:/seam(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
+      '@schemastud/blockdoc': https://codeload.github.com/schemastud/js/tar.gz/189e6fdbcb2e69d52962573916f76e9dcaa0dcd5#path:/blockdoc(5qrdeajtfrfhc6kbwn7vndojse)
+      '@schemastud/seam': https://codeload.github.com/schemastud/js/tar.gz/0eca2ac91985dfdc546848870fd0cfb16c54b498#path:/seam(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
       react: 19.2.8
       react-dom: 19.2.8(react@19.2.8)
 
-  '@schemastud/combobox@https://codeload.github.com/schemastud/js/tar.gz/9d4997753a6c0a241534453cffdc0ee00c494077#path:/combobox(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(react@19.2.8)':
+  '@schemastud/combobox@https://codeload.github.com/schemastud/js/tar.gz/a0d285113e3dc8c3e757392466ec019838d7f90b#path:/combobox(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(react@19.2.8)':
     dependencies:
-      '@schemastud/messages': https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3)
+      '@schemastud/messages': https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3)
       react: 19.2.8
 
-  '@schemastud/facets@https://codeload.github.com/schemastud/js/tar.gz/4414044f4b3297a84b1eb158be39236ce966fa17#path:/facets(@schemastud/combobox@https://codeload.github.com/schemastud/js/tar.gz/9d4997753a6c0a241534453cffdc0ee00c494077#path:/combobox(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(react@19.2.8))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(@tanstack/react-query@5.101.4(react@19.2.8))(lucide-react@0.475.0(react@19.2.8))(react@19.2.8)':
+  '@schemastud/facets@https://codeload.github.com/schemastud/js/tar.gz/0ab74e7b908e9068bf1ad0ee2ea18318bc31b378#path:/facets(@schemastud/combobox@https://codeload.github.com/schemastud/js/tar.gz/a0d285113e3dc8c3e757392466ec019838d7f90b#path:/combobox(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(react@19.2.8))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(@tanstack/react-query@5.101.4(react@19.2.8))(lucide-react@0.475.0(react@19.2.8))(react@19.2.8)':
     dependencies:
-      '@schemastud/combobox': https://codeload.github.com/schemastud/js/tar.gz/9d4997753a6c0a241534453cffdc0ee00c494077#path:/combobox(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(react@19.2.8)
-      '@schemastud/messages': https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3)
+      '@schemastud/combobox': https://codeload.github.com/schemastud/js/tar.gz/a0d285113e3dc8c3e757392466ec019838d7f90b#path:/combobox(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(react@19.2.8)
+      '@schemastud/messages': https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3)
       '@tanstack/react-query': 5.101.4(react@19.2.8)
       lucide-react: 0.475.0(react@19.2.8)
       react: 19.2.8
 
-  '@schemastud/frame-remote@https://codeload.github.com/schemastud/js/tar.gz/ba915f21b56c4aa4adfb90d8a18ad8417742a115#path:/frame-remote(@preact/signals-core@1.14.4)(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))':
+  '@schemastud/frame-remote@https://codeload.github.com/schemastud/js/tar.gz/fba275d206ce6224a824b1f9b17c5bdfaffcb704#path:/frame-remote(@preact/signals-core@1.14.4)(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))':
     dependencies:
       '@remote-dom/core': 1.12.1(@preact/signals-core@1.14.4)
-      '@schemastud/messages': https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3)
-      '@schemastud/seam': https://codeload.github.com/schemastud/js/tar.gz/ceaa0076c1e444a311e72bbef0f379e40e91d4fe#path:/seam(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
+      '@schemastud/messages': https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3)
+      '@schemastud/seam': https://codeload.github.com/schemastud/js/tar.gz/0eca2ac91985dfdc546848870fd0cfb16c54b498#path:/seam(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
       quickjs-emscripten: 0.32.0
     optionalDependencies:
       react: 19.2.8
@@ -7608,24 +7620,25 @@ snapshots:
       - preact
       - vite
 
-  '@schemastud/frame@https://codeload.github.com/schemastud/js/tar.gz/c84b1a8a77cdb0a0ff6f2dabb6414b511ea1831c#path:/frame(djb4gck7ccejblrp6fft6fkmle)':
+  '@schemastud/frame@https://codeload.github.com/schemastud/js/tar.gz/55e216ecbf95f5a1c870d8afc4a081005ef6b110#path:/frame(icsqtaqy3haso6zdycqj7xt3re)':
     dependencies:
       '@rjsf/core': 6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3))
       '@rjsf/shadcn': 6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3)
       '@rjsf/utils': 6.7.1(react@19.2.8)
       '@rjsf/validator-ajv8': 6.7.1(@rjsf/utils@6.7.1(react@19.2.8))
-      '@schemastud/combobox': https://codeload.github.com/schemastud/js/tar.gz/9d4997753a6c0a241534453cffdc0ee00c494077#path:/combobox(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(react@19.2.8)
-      '@schemastud/facets': https://codeload.github.com/schemastud/js/tar.gz/4414044f4b3297a84b1eb158be39236ce966fa17#path:/facets(@schemastud/combobox@https://codeload.github.com/schemastud/js/tar.gz/9d4997753a6c0a241534453cffdc0ee00c494077#path:/combobox(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(react@19.2.8))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(@tanstack/react-query@5.101.4(react@19.2.8))(lucide-react@0.475.0(react@19.2.8))(react@19.2.8)
-      '@schemastud/messages': https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3)
+      '@schemastud/combobox': https://codeload.github.com/schemastud/js/tar.gz/a0d285113e3dc8c3e757392466ec019838d7f90b#path:/combobox(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(react@19.2.8)
+      '@schemastud/facets': https://codeload.github.com/schemastud/js/tar.gz/0ab74e7b908e9068bf1ad0ee2ea18318bc31b378#path:/facets(@schemastud/combobox@https://codeload.github.com/schemastud/js/tar.gz/a0d285113e3dc8c3e757392466ec019838d7f90b#path:/combobox(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(react@19.2.8))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(@tanstack/react-query@5.101.4(react@19.2.8))(lucide-react@0.475.0(react@19.2.8))(react@19.2.8)
+      '@schemastud/messages': https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3)
       '@schemastud/registry': https://codeload.github.com/schemastud/js/tar.gz/a50cd2805f696b59cbe4882e22df40c7149666e2#path:/registry
-      '@schemastud/seam': https://codeload.github.com/schemastud/js/tar.gz/ceaa0076c1e444a311e72bbef0f379e40e91d4fe#path:/seam(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
-      '@schemastud/ui': https://codeload.github.com/schemastud/js/tar.gz/85adf3d498a76c2a993cfbbe03281a9225d8b853#path:/ui(bn4fwwcvxz6bbg3ch74tosqpyu)
+      '@schemastud/seam': https://codeload.github.com/schemastud/js/tar.gz/0eca2ac91985dfdc546848870fd0cfb16c54b498#path:/seam(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
+      '@schemastud/ui': https://codeload.github.com/schemastud/js/tar.gz/bfd2360816396f313a5e205759a9c1cf541daa1f#path:/ui(whnpitspkbzafkbwummdsqult4)
       '@tanstack/react-query': 5.101.4(react@19.2.8)
       lucide-react: 0.475.0(react@19.2.8)
       react: 19.2.8
       react-dom: 19.2.8(react@19.2.8)
       zustand: 5.0.14(@types/react@19.2.18)(immer@9.0.21)(react@19.2.8)(use-sync-external-store@1.7.0(react@19.2.8))
     transitivePeerDependencies:
+      - '@dnd-kit/core'
       - '@radix-ui/react-dialog'
       - '@radix-ui/react-select'
       - '@radix-ui/react-separator'
@@ -7636,10 +7649,10 @@ snapshots:
       - ajv
       - vite
 
-  '@schemastud/mainframe@https://codeload.github.com/schemastud/js/tar.gz/8ce718cc476a60245237ff0cdd4db801e0310b83#path:/mainframe(@preact/signals-core@1.14.4)(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))':
+  '@schemastud/mainframe@https://codeload.github.com/schemastud/js/tar.gz/c0fa2d6e9c94cc4d9350e76c5dc71f7607a2b6b1#path:/mainframe(@preact/signals-core@1.14.4)(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))':
     dependencies:
-      '@schemastud/frame-remote': https://codeload.github.com/schemastud/js/tar.gz/ba915f21b56c4aa4adfb90d8a18ad8417742a115#path:/frame-remote(@preact/signals-core@1.14.4)(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
-      '@schemastud/messages': https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3)
+      '@schemastud/frame-remote': https://codeload.github.com/schemastud/js/tar.gz/fba275d206ce6224a824b1f9b17c5bdfaffcb704#path:/frame-remote(@preact/signals-core@1.14.4)(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
+      '@schemastud/messages': https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3)
       '@schemastud/registry': https://codeload.github.com/schemastud/js/tar.gz/a50cd2805f696b59cbe4882e22df40c7149666e2#path:/registry
       react: 19.2.8
       react-rnd: 10.5.3(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
@@ -7654,31 +7667,31 @@ snapshots:
       - react-dom
       - vite
 
-  '@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3)':
+  '@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3)':
     optionalDependencies:
       react: 19.2.8
       typescript: 5.9.3
 
-  '@schemastud/nav@https://codeload.github.com/schemastud/js/tar.gz/5bbee2598f45df91b3690f8cbcf5410f79c008a5#path:/nav(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(react@19.2.8)':
+  '@schemastud/nav@https://codeload.github.com/schemastud/js/tar.gz/94b41b50e10307b38664f61adc0823af6619a95d#path:/nav(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(react@19.2.8)':
     dependencies:
-      '@schemastud/messages': https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3)
+      '@schemastud/messages': https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3)
       react: 19.2.8
 
   '@schemastud/registry@https://codeload.github.com/schemastud/js/tar.gz/a50cd2805f696b59cbe4882e22df40c7149666e2#path:/registry': {}
 
-  '@schemastud/seam@https://codeload.github.com/schemastud/js/tar.gz/ceaa0076c1e444a311e72bbef0f379e40e91d4fe#path:/seam(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))':
+  '@schemastud/seam@https://codeload.github.com/schemastud/js/tar.gz/0eca2ac91985dfdc546848870fd0cfb16c54b498#path:/seam(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))':
     dependencies:
       '@rjsf/core': 6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3))
       '@rjsf/shadcn': 6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3)
       '@rjsf/utils': 6.7.1(react@19.2.8)
       '@rjsf/validator-ajv8': 6.7.1(@rjsf/utils@6.7.1(react@19.2.8))
-      '@schemastud/messages': https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3)
+      '@schemastud/messages': https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3)
       ajv: 8.20.0
       react: 19.2.8
     optionalDependencies:
       vite: 8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)
 
-  '@schemastud/ui@https://codeload.github.com/schemastud/js/tar.gz/85adf3d498a76c2a993cfbbe03281a9225d8b853#path:/ui(bn4fwwcvxz6bbg3ch74tosqpyu)':
+  '@schemastud/ui@https://codeload.github.com/schemastud/js/tar.gz/bfd2360816396f313a5e205759a9c1cf541daa1f#path:/ui(whnpitspkbzafkbwummdsqult4)':
     dependencies:
       '@radix-ui/react-dialog': 1.1.23(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       '@radix-ui/react-select': 2.3.7(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
@@ -7686,7 +7699,7 @@ snapshots:
       '@radix-ui/react-slot': 1.3.3(@types/react@19.2.18)(react@19.2.8)
       '@radix-ui/react-switch': 1.3.7(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       '@radix-ui/react-tooltip': 1.2.16(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
-      '@schemastud/messages': https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3)
+      '@schemastud/messages': https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3)
       '@tanstack/react-table': 8.21.3(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       class-variance-authority: 0.7.1
       clsx: 2.1.1
@@ -7739,44 +7752,45 @@ snapshots:
 
   '@splicewire/_resources@git+https://github.com/splicewire/_resources.git#33be024a9c5386f0a18bd8f928cc092485a12346': {}
 
-  '@splicewire/beam-accounts@https://codeload.github.com/splicewire/beam/tar.gz/568060e39b078c2f5fbd7652f54eea2aa7b84162#path:/beam-accounts(zxjekiggtu7ky5a6saz5vct4f4)':
+  '@splicewire/beam-accounts@https://codeload.github.com/splicewire/beam/tar.gz/7a8641b0e5b94b2afcf5099ba71aa6dfa0717a9b#path:/beam-accounts(74sfvmcp5hzjvlml3nq3b3uy44)':
     dependencies:
-      '@schemastud/combobox': https://codeload.github.com/schemastud/js/tar.gz/9d4997753a6c0a241534453cffdc0ee00c494077#path:/combobox(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(react@19.2.8)
-      '@schemastud/frame': https://codeload.github.com/schemastud/js/tar.gz/c84b1a8a77cdb0a0ff6f2dabb6414b511ea1831c#path:/frame(djb4gck7ccejblrp6fft6fkmle)
-      '@schemastud/messages': https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3)
-      '@schemastud/seam': https://codeload.github.com/schemastud/js/tar.gz/ceaa0076c1e444a311e72bbef0f379e40e91d4fe#path:/seam(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
-      '@schemastud/ui': https://codeload.github.com/schemastud/js/tar.gz/85adf3d498a76c2a993cfbbe03281a9225d8b853#path:/ui(bn4fwwcvxz6bbg3ch74tosqpyu)
+      '@schemastud/combobox': https://codeload.github.com/schemastud/js/tar.gz/a0d285113e3dc8c3e757392466ec019838d7f90b#path:/combobox(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(react@19.2.8)
+      '@schemastud/frame': https://codeload.github.com/schemastud/js/tar.gz/55e216ecbf95f5a1c870d8afc4a081005ef6b110#path:/frame(icsqtaqy3haso6zdycqj7xt3re)
+      '@schemastud/messages': https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3)
+      '@schemastud/seam': https://codeload.github.com/schemastud/js/tar.gz/0eca2ac91985dfdc546848870fd0cfb16c54b498#path:/seam(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
+      '@schemastud/ui': https://codeload.github.com/schemastud/js/tar.gz/bfd2360816396f313a5e205759a9c1cf541daa1f#path:/ui(whnpitspkbzafkbwummdsqult4)
       '@splicewire/beam-resources': https://codeload.github.com/splicewire/beam/tar.gz/d4c60c05cf9658febc401d1634c2a6c9fb917516#path:/beam-resources
-      '@splicewire/beam-ux': https://codeload.github.com/splicewire/beam/tar.gz/50bb34055ea28f33e62de86164b4c1d737a637b0#path:/beam-ux(gu5ytslqehpba2zlhubrprtabu)
+      '@splicewire/beam-ux': https://codeload.github.com/splicewire/beam/tar.gz/ba19f048757303112aa6d4e55868251a2208a1e1#path:/beam-ux(jkjurri34iznbg2l6c7pr5rsnu)
       '@tanstack/react-query': 5.101.4(react@19.2.8)
       '@tanstack/react-table': 8.21.3(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       lucide-react: 0.475.0(react@19.2.8)
       react: 19.2.8
     optionalDependencies:
-      '@splicewire/beam-agreements': https://codeload.github.com/splicewire/beam/tar.gz/7cfee94ffd6d6744d86be09812104311bba828a1#path:/beam-agreements(6ggqcce2g4jhch435z42xgijbm)
+      '@splicewire/beam-agreements': https://codeload.github.com/splicewire/beam/tar.gz/61853992f1d5ff90a29d2a52c37e518e476090ab#path:/beam-agreements(l6p7soy36pytgjykh6phgn4qju)
 
-  '@splicewire/beam-agreements@https://codeload.github.com/splicewire/beam/tar.gz/7cfee94ffd6d6744d86be09812104311bba828a1#path:/beam-agreements(6ggqcce2g4jhch435z42xgijbm)':
+  '@splicewire/beam-agreements@https://codeload.github.com/splicewire/beam/tar.gz/61853992f1d5ff90a29d2a52c37e518e476090ab#path:/beam-agreements(l6p7soy36pytgjykh6phgn4qju)':
     dependencies:
-      '@schemastud/frame': https://codeload.github.com/schemastud/js/tar.gz/c84b1a8a77cdb0a0ff6f2dabb6414b511ea1831c#path:/frame(djb4gck7ccejblrp6fft6fkmle)
-      '@schemastud/seam': https://codeload.github.com/schemastud/js/tar.gz/ceaa0076c1e444a311e72bbef0f379e40e91d4fe#path:/seam(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
+      '@schemastud/frame': https://codeload.github.com/schemastud/js/tar.gz/55e216ecbf95f5a1c870d8afc4a081005ef6b110#path:/frame(icsqtaqy3haso6zdycqj7xt3re)
+      '@schemastud/seam': https://codeload.github.com/schemastud/js/tar.gz/0eca2ac91985dfdc546848870fd0cfb16c54b498#path:/seam(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
       '@tanstack/react-query': 5.101.4(react@19.2.8)
       react: 19.2.8
 
-  '@splicewire/beam-docs@https://codeload.github.com/splicewire/beam/tar.gz/6ed20f90d4b047cf1327f8e606934e4424b6ce86#path:/beam-docs(vmhc7itlvxbuhoutshtcvbfmni)':
+  '@splicewire/beam-docs@https://codeload.github.com/splicewire/beam/tar.gz/8ce3bdc453a71c57aa888e8d7753eeedd61579ee#path:/beam-docs(fsygvufzhsgpwjaovhdjwpfcou)':
     dependencies:
       '@rjsf/utils': 6.7.1(react@19.2.8)
-      '@schemastud/combobox': https://codeload.github.com/schemastud/js/tar.gz/9d4997753a6c0a241534453cffdc0ee00c494077#path:/combobox(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(react@19.2.8)
-      '@schemastud/frame': https://codeload.github.com/schemastud/js/tar.gz/c84b1a8a77cdb0a0ff6f2dabb6414b511ea1831c#path:/frame(djb4gck7ccejblrp6fft6fkmle)
-      '@schemastud/nav': https://codeload.github.com/schemastud/js/tar.gz/5bbee2598f45df91b3690f8cbcf5410f79c008a5#path:/nav(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(react@19.2.8)
-      '@schemastud/seam': https://codeload.github.com/schemastud/js/tar.gz/ceaa0076c1e444a311e72bbef0f379e40e91d4fe#path:/seam(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
-      '@splicewire/beam-mdx': https://codeload.github.com/splicewire/beam/tar.gz/bd2b64e845a919952e57e31843fcc5cbb4ca3f12#path:/beam-mdx(@inertiajs/react@3.6.1(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(@mdx-js/mdx@3.1.1)(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@splicewire/beam-ux@https://codeload.github.com/splicewire/beam/tar.gz/50bb34055ea28f33e62de86164b4c1d737a637b0#path:/beam-ux(gu5ytslqehpba2zlhubrprtabu))(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
-      '@splicewire/beam-ux': https://codeload.github.com/splicewire/beam/tar.gz/50bb34055ea28f33e62de86164b4c1d737a637b0#path:/beam-ux(gu5ytslqehpba2zlhubrprtabu)
+      '@schemastud/combobox': https://codeload.github.com/schemastud/js/tar.gz/a0d285113e3dc8c3e757392466ec019838d7f90b#path:/combobox(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(react@19.2.8)
+      '@schemastud/frame': https://codeload.github.com/schemastud/js/tar.gz/55e216ecbf95f5a1c870d8afc4a081005ef6b110#path:/frame(icsqtaqy3haso6zdycqj7xt3re)
+      '@schemastud/messages': https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3)
+      '@schemastud/nav': https://codeload.github.com/schemastud/js/tar.gz/94b41b50e10307b38664f61adc0823af6619a95d#path:/nav(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(react@19.2.8)
+      '@schemastud/seam': https://codeload.github.com/schemastud/js/tar.gz/0eca2ac91985dfdc546848870fd0cfb16c54b498#path:/seam(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
+      '@splicewire/beam-mdx': https://codeload.github.com/splicewire/beam/tar.gz/e81c33f73c62376aaeae165f2c9c2abca2e51d40#path:/beam-mdx(@inertiajs/react@3.6.1(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(@mdx-js/mdx@3.1.1)(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(@splicewire/beam-ux@https://codeload.github.com/splicewire/beam/tar.gz/ba19f048757303112aa6d4e55868251a2208a1e1#path:/beam-ux(jkjurri34iznbg2l6c7pr5rsnu))(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
+      '@splicewire/beam-ux': https://codeload.github.com/splicewire/beam/tar.gz/ba19f048757303112aa6d4e55868251a2208a1e1#path:/beam-ux(jkjurri34iznbg2l6c7pr5rsnu)
       react: 19.2.8
       react-dom: 19.2.8(react@19.2.8)
     optionalDependencies:
       '@inertiajs/react': 3.6.1(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
 
-  '@splicewire/beam-inertia@https://codeload.github.com/splicewire/beam/tar.gz/241fb706b9b66219bf9a1c2829b2ed39ac7b6247#path:/beam-inertia(uvzjfaz6f3jk7jjqzqq5j7zosa)':
+  '@splicewire/beam-inertia@https://codeload.github.com/splicewire/beam/tar.gz/a3a3bf67ccbede3b7abb40977937d4d747ba86f8#path:/beam-inertia(xeh7nqp5rqfjln6oekp6hijit4)':
     dependencies:
       '@inertiajs/core': 3.6.1
       '@inertiajs/react': 3.6.1(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
@@ -7794,16 +7808,16 @@ snapshots:
       '@radix-ui/react-toggle': 1.1.18(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       '@radix-ui/react-toggle-group': 1.1.19(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       '@radix-ui/react-tooltip': 1.2.16(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
-      '@schemastud/frame': https://codeload.github.com/schemastud/js/tar.gz/c84b1a8a77cdb0a0ff6f2dabb6414b511ea1831c#path:/frame(djb4gck7ccejblrp6fft6fkmle)
-      '@schemastud/mainframe': https://codeload.github.com/schemastud/js/tar.gz/8ce718cc476a60245237ff0cdd4db801e0310b83#path:/mainframe(@preact/signals-core@1.14.4)(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
-      '@schemastud/messages': https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3)
-      '@schemastud/seam': https://codeload.github.com/schemastud/js/tar.gz/ceaa0076c1e444a311e72bbef0f379e40e91d4fe#path:/seam(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
-      '@schemastud/ui': https://codeload.github.com/schemastud/js/tar.gz/85adf3d498a76c2a993cfbbe03281a9225d8b853#path:/ui(bn4fwwcvxz6bbg3ch74tosqpyu)
-      '@splicewire/beam-accounts': https://codeload.github.com/splicewire/beam/tar.gz/568060e39b078c2f5fbd7652f54eea2aa7b84162#path:/beam-accounts(zxjekiggtu7ky5a6saz5vct4f4)
-      '@splicewire/beam-intake': https://codeload.github.com/splicewire/beam/tar.gz/edbd80484306194f408e4da17c56d92fc69a1260#path:/beam-intake(dl452tyhfunjnunuw5w6vqs3wy)
-      '@splicewire/beam-mainframe': https://codeload.github.com/splicewire/beam/tar.gz/f2c38346cc1d23fb621bdfdb5a625b17a92c2126#path:/beam-mainframe(@preact/signals-core@1.14.4)(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
+      '@schemastud/frame': https://codeload.github.com/schemastud/js/tar.gz/55e216ecbf95f5a1c870d8afc4a081005ef6b110#path:/frame(icsqtaqy3haso6zdycqj7xt3re)
+      '@schemastud/mainframe': https://codeload.github.com/schemastud/js/tar.gz/c0fa2d6e9c94cc4d9350e76c5dc71f7607a2b6b1#path:/mainframe(@preact/signals-core@1.14.4)(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
+      '@schemastud/messages': https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3)
+      '@schemastud/seam': https://codeload.github.com/schemastud/js/tar.gz/0eca2ac91985dfdc546848870fd0cfb16c54b498#path:/seam(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
+      '@schemastud/ui': https://codeload.github.com/schemastud/js/tar.gz/bfd2360816396f313a5e205759a9c1cf541daa1f#path:/ui(whnpitspkbzafkbwummdsqult4)
+      '@splicewire/beam-accounts': https://codeload.github.com/splicewire/beam/tar.gz/7a8641b0e5b94b2afcf5099ba71aa6dfa0717a9b#path:/beam-accounts(74sfvmcp5hzjvlml3nq3b3uy44)
+      '@splicewire/beam-intake': https://codeload.github.com/splicewire/beam/tar.gz/bed8abeeb070b50e2a7588158ef4c93515a59f34#path:/beam-intake(anqh4oo5cfnrz4o4vsobvtm23i)
+      '@splicewire/beam-mainframe': https://codeload.github.com/splicewire/beam/tar.gz/7f20efb9dd2cfd7c7f9b9d23534850f59db94fe5#path:/beam-mainframe(@preact/signals-core@1.14.4)(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
       '@splicewire/beam-resources': https://codeload.github.com/splicewire/beam/tar.gz/d4c60c05cf9658febc401d1634c2a6c9fb917516#path:/beam-resources
-      '@splicewire/beam-ux': https://codeload.github.com/splicewire/beam/tar.gz/50bb34055ea28f33e62de86164b4c1d737a637b0#path:/beam-ux(gu5ytslqehpba2zlhubrprtabu)
+      '@splicewire/beam-ux': https://codeload.github.com/splicewire/beam/tar.gz/ba19f048757303112aa6d4e55868251a2208a1e1#path:/beam-ux(jkjurri34iznbg2l6c7pr5rsnu)
       '@tanstack/react-query': 5.101.4(react@19.2.8)
       class-variance-authority: 0.7.1
       clsx: 2.1.1
@@ -7814,18 +7828,20 @@ snapshots:
       sonner: 2.0.8(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       tailwind-merge: 3.6.0
 
-  '@splicewire/beam-intake@https://codeload.github.com/splicewire/beam/tar.gz/edbd80484306194f408e4da17c56d92fc69a1260#path:/beam-intake(dl452tyhfunjnunuw5w6vqs3wy)':
+  '@splicewire/beam-intake@https://codeload.github.com/splicewire/beam/tar.gz/bed8abeeb070b50e2a7588158ef4c93515a59f34#path:/beam-intake(anqh4oo5cfnrz4o4vsobvtm23i)':
     dependencies:
-      '@schemastud/frame': https://codeload.github.com/schemastud/js/tar.gz/c84b1a8a77cdb0a0ff6f2dabb6414b511ea1831c#path:/frame(djb4gck7ccejblrp6fft6fkmle)
-      '@schemastud/seam': https://codeload.github.com/schemastud/js/tar.gz/ceaa0076c1e444a311e72bbef0f379e40e91d4fe#path:/seam(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
-      '@schemastud/ui': https://codeload.github.com/schemastud/js/tar.gz/85adf3d498a76c2a993cfbbe03281a9225d8b853#path:/ui(bn4fwwcvxz6bbg3ch74tosqpyu)
+      '@schemastud/frame': https://codeload.github.com/schemastud/js/tar.gz/55e216ecbf95f5a1c870d8afc4a081005ef6b110#path:/frame(icsqtaqy3haso6zdycqj7xt3re)
+      '@schemastud/messages': https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3)
+      '@schemastud/seam': https://codeload.github.com/schemastud/js/tar.gz/0eca2ac91985dfdc546848870fd0cfb16c54b498#path:/seam(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
+      '@schemastud/ui': https://codeload.github.com/schemastud/js/tar.gz/bfd2360816396f313a5e205759a9c1cf541daa1f#path:/ui(whnpitspkbzafkbwummdsqult4)
       '@splicewire/beam-resources': https://codeload.github.com/splicewire/beam/tar.gz/d4c60c05cf9658febc401d1634c2a6c9fb917516#path:/beam-resources
       '@tanstack/react-query': 5.101.4(react@19.2.8)
       react: 19.2.8
 
-  '@splicewire/beam-mainframe@https://codeload.github.com/splicewire/beam/tar.gz/f2c38346cc1d23fb621bdfdb5a625b17a92c2126#path:/beam-mainframe(@preact/signals-core@1.14.4)(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))':
+  '@splicewire/beam-mainframe@https://codeload.github.com/splicewire/beam/tar.gz/7f20efb9dd2cfd7c7f9b9d23534850f59db94fe5#path:/beam-mainframe(@preact/signals-core@1.14.4)(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))':
     dependencies:
-      '@schemastud/mainframe': https://codeload.github.com/schemastud/js/tar.gz/8ce718cc476a60245237ff0cdd4db801e0310b83#path:/mainframe(@preact/signals-core@1.14.4)(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
+      '@schemastud/mainframe': https://codeload.github.com/schemastud/js/tar.gz/c0fa2d6e9c94cc4d9350e76c5dc71f7607a2b6b1#path:/mainframe(@preact/signals-core@1.14.4)(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
+      '@schemastud/messages': https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3)
       react: 19.2.8
     transitivePeerDependencies:
       - '@preact/signals-core'
@@ -7833,15 +7849,15 @@ snapshots:
       - '@rjsf/shadcn'
       - '@rjsf/utils'
       - '@rjsf/validator-ajv8'
-      - '@schemastud/messages'
       - ajv
       - preact
       - react-dom
       - vite
 
-  '@splicewire/beam-mdx@https://codeload.github.com/splicewire/beam/tar.gz/bd2b64e845a919952e57e31843fcc5cbb4ca3f12#path:/beam-mdx(@inertiajs/react@3.6.1(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(@mdx-js/mdx@3.1.1)(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@splicewire/beam-ux@https://codeload.github.com/splicewire/beam/tar.gz/50bb34055ea28f33e62de86164b4c1d737a637b0#path:/beam-ux(gu5ytslqehpba2zlhubrprtabu))(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))':
-    dependencies:
+  ? '@splicewire/beam-mdx@https://codeload.github.com/splicewire/beam/tar.gz/e81c33f73c62376aaeae165f2c9c2abca2e51d40#path:/beam-mdx(@inertiajs/react@3.6.1(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(@mdx-js/mdx@3.1.1)(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(@splicewire/beam-ux@https://codeload.github.com/splicewire/beam/tar.gz/ba19f048757303112aa6d4e55868251a2208a1e1#path:/beam-ux(jkjurri34iznbg2l6c7pr5rsnu))(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))'
+  : dependencies:
       '@inertiajs/react': 3.6.1(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+      '@schemastud/messages': https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3)
       mdast-util-from-markdown: 2.0.3
       mdast-util-gfm-table: 2.0.0
       mdast-util-mdx: 3.0.0
@@ -7857,21 +7873,21 @@ snapshots:
       '@rjsf/shadcn': 6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3)
       '@rjsf/utils': 6.7.1(react@19.2.8)
       '@rjsf/validator-ajv8': 6.7.1(@rjsf/utils@6.7.1(react@19.2.8))
-      '@splicewire/beam-ux': https://codeload.github.com/splicewire/beam/tar.gz/50bb34055ea28f33e62de86164b4c1d737a637b0#path:/beam-ux(gu5ytslqehpba2zlhubrprtabu)
+      '@splicewire/beam-ux': https://codeload.github.com/splicewire/beam/tar.gz/ba19f048757303112aa6d4e55868251a2208a1e1#path:/beam-ux(jkjurri34iznbg2l6c7pr5rsnu)
       vite: 8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)
     transitivePeerDependencies:
       - supports-color
 
   '@splicewire/beam-resources@https://codeload.github.com/splicewire/beam/tar.gz/d4c60c05cf9658febc401d1634c2a6c9fb917516#path:/beam-resources': {}
 
-  '@splicewire/beam-ux-prototype@https://codeload.github.com/splicewire/beam/tar.gz/7d7874ff78ba82e0b2e1e838a001c585c5e28137#path:/beam-ux-prototype(@schemastud/ui@https://codeload.github.com/schemastud/js/tar.gz/85adf3d498a76c2a993cfbbe03281a9225d8b853#path:/ui(bn4fwwcvxz6bbg3ch74tosqpyu))(lucide-react@0.475.0(react@19.2.8))(react-router@7.18.2(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(react@19.2.8)':
+  '@splicewire/beam-ux-prototype@https://codeload.github.com/splicewire/beam/tar.gz/e6ae9532f1afb4ef7d425df2f28735bad7c0485c#path:/beam-ux-prototype(@schemastud/ui@https://codeload.github.com/schemastud/js/tar.gz/bfd2360816396f313a5e205759a9c1cf541daa1f#path:/ui(whnpitspkbzafkbwummdsqult4))(lucide-react@0.475.0(react@19.2.8))(react-router@7.18.2(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(react@19.2.8)':
     dependencies:
-      '@schemastud/ui': https://codeload.github.com/schemastud/js/tar.gz/85adf3d498a76c2a993cfbbe03281a9225d8b853#path:/ui(bn4fwwcvxz6bbg3ch74tosqpyu)
+      '@schemastud/ui': https://codeload.github.com/schemastud/js/tar.gz/bfd2360816396f313a5e205759a9c1cf541daa1f#path:/ui(whnpitspkbzafkbwummdsqult4)
       lucide-react: 0.475.0(react@19.2.8)
       react: 19.2.8
       react-router: 7.18.2(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
 
-  '@splicewire/beam-ux@https://codeload.github.com/splicewire/beam/tar.gz/50bb34055ea28f33e62de86164b4c1d737a637b0#path:/beam-ux(gu5ytslqehpba2zlhubrprtabu)':
+  '@splicewire/beam-ux@https://codeload.github.com/splicewire/beam/tar.gz/ba19f048757303112aa6d4e55868251a2208a1e1#path:/beam-ux(jkjurri34iznbg2l6c7pr5rsnu)':
     dependencies:
       '@babel/parser': 7.29.8
       '@babel/types': 7.29.8
@@ -7880,14 +7896,14 @@ snapshots:
       '@rjsf/shadcn': 6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3)
       '@rjsf/utils': 6.7.1(react@19.2.8)
       '@rjsf/validator-ajv8': 6.7.1(@rjsf/utils@6.7.1(react@19.2.8))
-      '@schemastud/blockdoc': https://codeload.github.com/schemastud/js/tar.gz/2d3a1a1af7635e75eb6c8ea0b734e909e70ef326#path:/blockdoc(7q3ivawqsp66dc272adkzydtca)
-      '@schemastud/frame': https://codeload.github.com/schemastud/js/tar.gz/c84b1a8a77cdb0a0ff6f2dabb6414b511ea1831c#path:/frame(djb4gck7ccejblrp6fft6fkmle)
-      '@schemastud/messages': https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3)
+      '@schemastud/blockdoc': https://codeload.github.com/schemastud/js/tar.gz/189e6fdbcb2e69d52962573916f76e9dcaa0dcd5#path:/blockdoc(5qrdeajtfrfhc6kbwn7vndojse)
+      '@schemastud/frame': https://codeload.github.com/schemastud/js/tar.gz/55e216ecbf95f5a1c870d8afc4a081005ef6b110#path:/frame(icsqtaqy3haso6zdycqj7xt3re)
+      '@schemastud/messages': https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3)
       '@schemastud/registry': https://codeload.github.com/schemastud/js/tar.gz/a50cd2805f696b59cbe4882e22df40c7149666e2#path:/registry
-      '@schemastud/seam': https://codeload.github.com/schemastud/js/tar.gz/ceaa0076c1e444a311e72bbef0f379e40e91d4fe#path:/seam(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
-      '@schemastud/ui': https://codeload.github.com/schemastud/js/tar.gz/85adf3d498a76c2a993cfbbe03281a9225d8b853#path:/ui(bn4fwwcvxz6bbg3ch74tosqpyu)
+      '@schemastud/seam': https://codeload.github.com/schemastud/js/tar.gz/0eca2ac91985dfdc546848870fd0cfb16c54b498#path:/seam(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
+      '@schemastud/ui': https://codeload.github.com/schemastud/js/tar.gz/bfd2360816396f313a5e205759a9c1cf541daa1f#path:/ui(whnpitspkbzafkbwummdsqult4)
       '@splicewire/beam-resources': https://codeload.github.com/splicewire/beam/tar.gz/d4c60c05cf9658febc401d1634c2a6c9fb917516#path:/beam-resources
-      '@splicewire/beam-workflows': https://codeload.github.com/splicewire/beam/tar.gz/a54faa640c60700100ab2e77414132d87f2bc03c#path:/beam-workflows(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(@schemastud/ui@https://codeload.github.com/schemastud/js/tar.gz/85adf3d498a76c2a993cfbbe03281a9225d8b853#path:/ui(bn4fwwcvxz6bbg3ch74tosqpyu))(@tanstack/react-query@5.101.4(react@19.2.8))(@xyflow/react@12.12.1(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(immer@9.0.21)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(lucide-react@0.475.0(react@19.2.8))(react@19.2.8)
+      '@splicewire/beam-workflows': https://codeload.github.com/splicewire/beam/tar.gz/ca6113268f67549efda740d1319260331562cfb1#path:/beam-workflows(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(@schemastud/ui@https://codeload.github.com/schemastud/js/tar.gz/bfd2360816396f313a5e205759a9c1cf541daa1f#path:/ui(whnpitspkbzafkbwummdsqult4))(@tanstack/react-query@5.101.4(react@19.2.8))(@xyflow/react@12.12.1(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(immer@9.0.21)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(lucide-react@0.475.0(react@19.2.8))(react@19.2.8)
       '@tanstack/react-query': 5.101.4(react@19.2.8)
       lucide-react: 0.475.0(react@19.2.8)
       mdast-util-from-markdown: 2.0.3
@@ -7895,15 +7911,15 @@ snapshots:
       recast: 0.23.21
       zustand: 5.0.14(@types/react@19.2.18)(immer@9.0.21)(react@19.2.8)(use-sync-external-store@1.7.0(react@19.2.8))
     optionalDependencies:
-      '@schemastud/chat': https://codeload.github.com/schemastud/js/tar.gz/9155a99b2b6b6f5ead0d412a7b2e4eb819b67e69#path:/chat(bif6h2wsj2jj3uwhpuhqnbl7my)
-      '@schemastud/mainframe': https://codeload.github.com/schemastud/js/tar.gz/8ce718cc476a60245237ff0cdd4db801e0310b83#path:/mainframe(@preact/signals-core@1.14.4)(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
+      '@schemastud/chat': https://codeload.github.com/schemastud/js/tar.gz/add66ab4f6e7a6736bf37773c8135e6ebe1328ef#path:/chat(7wn5wr5qqiib5vp54syr3n3rn4)
+      '@schemastud/mainframe': https://codeload.github.com/schemastud/js/tar.gz/c0fa2d6e9c94cc4d9350e76c5dc71f7607a2b6b1#path:/mainframe(@preact/signals-core@1.14.4)(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/shadcn@6.7.1(@rjsf/core@6.7.1(@rjsf/utils@6.7.1(react@19.2.8))(react@19.2.8)(vue@3.5.42(typescript@5.9.3)))(@rjsf/utils@6.7.1(react@19.2.8))(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(tailwindcss@4.3.3))(@rjsf/utils@6.7.1(react@19.2.8))(@rjsf/validator-ajv8@6.7.1(@rjsf/utils@6.7.1(react@19.2.8)))(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(ajv@8.20.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(vite@8.2.1(@types/node@22.20.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
     transitivePeerDependencies:
       - supports-color
 
-  '@splicewire/beam-workflows@https://codeload.github.com/splicewire/beam/tar.gz/a54faa640c60700100ab2e77414132d87f2bc03c#path:/beam-workflows(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3))(@schemastud/ui@https://codeload.github.com/schemastud/js/tar.gz/85adf3d498a76c2a993cfbbe03281a9225d8b853#path:/ui(bn4fwwcvxz6bbg3ch74tosqpyu))(@tanstack/react-query@5.101.4(react@19.2.8))(@xyflow/react@12.12.1(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(immer@9.0.21)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(lucide-react@0.475.0(react@19.2.8))(react@19.2.8)':
+  '@splicewire/beam-workflows@https://codeload.github.com/splicewire/beam/tar.gz/ca6113268f67549efda740d1319260331562cfb1#path:/beam-workflows(@schemastud/messages@https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3))(@schemastud/ui@https://codeload.github.com/schemastud/js/tar.gz/bfd2360816396f313a5e205759a9c1cf541daa1f#path:/ui(whnpitspkbzafkbwummdsqult4))(@tanstack/react-query@5.101.4(react@19.2.8))(@xyflow/react@12.12.1(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(immer@9.0.21)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(lucide-react@0.475.0(react@19.2.8))(react@19.2.8)':
     dependencies:
-      '@schemastud/messages': https://codeload.github.com/schemastud/js/tar.gz/d512ca82472a09a39370bd0b42606899cdee8003#path:/messages(react@19.2.8)(typescript@5.9.3)
-      '@schemastud/ui': https://codeload.github.com/schemastud/js/tar.gz/85adf3d498a76c2a993cfbbe03281a9225d8b853#path:/ui(bn4fwwcvxz6bbg3ch74tosqpyu)
+      '@schemastud/messages': https://codeload.github.com/schemastud/js/tar.gz/11040a803685553f7bdf042de7948c963c5c36f5#path:/messages(react@19.2.8)(typescript@5.9.3)
+      '@schemastud/ui': https://codeload.github.com/schemastud/js/tar.gz/bfd2360816396f313a5e205759a9c1cf541daa1f#path:/ui(whnpitspkbzafkbwummdsqult4)
       '@splicewire/beam-resources': https://codeload.github.com/splicewire/beam/tar.gz/d4c60c05cf9658febc401d1634c2a6c9fb917516#path:/beam-resources
       '@tanstack/react-query': 5.101.4(react@19.2.8)
       '@xyflow/react': 12.12.1(@types/react-dom@19.2.4(@types/react@19.2.18))(@types/react@19.2.18)(immer@9.0.21)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
