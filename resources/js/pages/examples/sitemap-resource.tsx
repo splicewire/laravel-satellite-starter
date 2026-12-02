@@ -1,43 +1,20 @@
 import { Head, Link, router, usePage } from '@inertiajs/react';
-import { useEffect, useMemo, useState } from 'react';
-import type { ReactNode } from 'react';
-import { useQuery } from '@tanstack/react-query';
+import { useMemo } from 'react';
 import {
-    FrameProvider,
     DefaultFormBody,
-    ListShell,
     EditShell,
-    createWidgetRegistry,
-    useBrowserUrlState,
+    FrameActionError,
+    ListShell,
+    createFrameKit,
 } from '@schemastud/frame';
-import type {
-    FrameInjection,
-    ContextManifest,
-    FormBodySlotProps,
-} from '@schemastud/frame';
-import { shadcnEditSlots, shadcnListSlots } from '@schemastud/frame/shadcn';
-import type { SchemaNode } from '@schemastud/seam';
-import {
-    Button,
-    Input,
-    Label,
-    Badge,
-    Skeleton,
-    Popover,
-    PopoverTrigger,
-    PopoverContent,
-    SimpleSelect,
-} from '@schemastud/ui';
-import {
-    frameJson,
-    sitemapTransport,
-    SitemapRequestError,
-    SitemapTextBox,
-} from '@/examples/sitemap-transport';
+import type { FormBodySlotProps, FrameKit } from '@schemastud/frame';
+import { Button } from '@schemastud/ui';
 import { useHostMessages } from '@/lib/messages';
 import type { SitemapExamplePageData } from '@/generated/App/Data/Pages';
 
-const Box = ({ children }: { children?: ReactNode }) => <div>{children}</div>;
+/** laravel-frame's socket on this host: config/frame.php sets no prefix, so it serves at the package's default `frame`. */
+const FRAME_PREFIX = '/frame';
+
 function ExampleFormBody(props: FormBodySlotProps) {
     const messages = useHostMessages();
     // Presentation labels only; the served schema, field names and validation rules are preserved.
@@ -68,46 +45,41 @@ function ExampleFormBody(props: FormBodySlotProps) {
 
     return <DefaultFormBody {...props} schema={schema} />;
 }
-const primitives: FrameInjection['primitives'] = {
-    Button,
-    Input,
-    Label,
-    Badge,
-    Skeleton,
-    Popover,
-    PopoverTrigger,
-    PopoverContent,
-    SimpleSelect,
-    Table: Box,
-    SidePanel: Box,
-};
+
+/**
+ * One kit per signed-in actor for this socket, kept at module scope: frame owns the session transport (CSRF, FrameActionError
+ * on any non-2xx), the primitives and slots, the schema fetch and the manifest read. `can` is frame's default: reads true,
+ * `create` from the actor's manifest. `update` is never asked here (the detail is read-only), and the writable /sitemap
+ * console keeps authoring.
+ *
+ * Keyed by actor because a kit's transport IS its cache scope (frame keys the manifest and rows by `transportScope(transport)`
+ * in the app's one shared QueryClient): a sign-out and a sign-in as someone else in the same tab must get a new transport, or
+ * the second actor would read the first one's cached manifest (capabilities) and rows.
+ */
+const kits = new Map<string, FrameKit>();
+
+function frameFor(actor: string): FrameKit {
+    let kit = kits.get(actor);
+
+    if (!kit) {
+        kit = createFrameKit({
+            prefix: FRAME_PREFIX,
+            editSlots: { FormBody: ExampleFormBody },
+        });
+        kits.set(actor, kit);
+    }
+
+    return kit;
+}
 
 /** Existing app chrome and QueryClient surround this small host-owned Frame consumer. */
-export default function SitemapExample(address: SitemapExamplePageData) {
+export default function SitemapExample(page: SitemapExamplePageData) {
     const messages = useHostMessages();
-    // the seam's text for the transport, STABLE across catalogs (SitemapTextBox): the transport and Frame's injection are built once,
-    // and a locale switch never rebuilds them (that would reset Frame's cache and could drop an open form); the effect hands the box
-    // the current catalog's `t`
-    const [textBox] = useState(() => new SitemapTextBox(messages.t));
-    useEffect(() => {
-        textBox.use(messages.t);
-    }, [textBox, messages]);
-    const text = textBox.text;
     const { auth } = usePage<{
         auth: { user: { id: string | number } | null };
     }>().props;
-    const actor = auth.user ? String(auth.user.id) : null;
-    const manifest = useQuery({
-        queryKey: ['satellite-sitemap-example', actor, address.manifestUrl],
-        queryFn: () =>
-            frameJson<{ contexts: Record<string, ContextManifest> }>(
-                address.manifestUrl,
-                'GET',
-                undefined,
-                text,
-            ),
-        staleTime: 0,
-    });
+    const frame = frameFor(auth.user ? String(auth.user.id) : 'guest');
+    const manifest = frame.useManifest();
     const sourceContext = manifest.data?.contexts.sitemap;
     const context = useMemo(
         () =>
@@ -123,55 +95,6 @@ export default function SitemapExample(address: SitemapExamplePageData) {
                 : undefined,
         [sourceContext, messages],
     );
-    // The transport's identity is Frame's cache authority boundary; keep it stable per actor/endpoint.
-    const transport = useMemo(
-        () =>
-            sitemapTransport(
-                {
-                    resourceUrl: address.resourceUrl,
-                    schemaUrl: address.schemaUrl,
-                    recordUrlTemplate: address.recordUrlTemplate,
-                },
-                actor,
-                // the transport's user-facing error reads the seam through the page (it is outside React itself)
-                text,
-            ),
-        [
-            text,
-            actor,
-            address.resourceUrl,
-            address.schemaUrl,
-            address.recordUrlTemplate,
-        ],
-    );
-    const registry = useMemo(() => createWidgetRegistry(), []);
-    const injection = useMemo<FrameInjection>(
-        () => ({
-            transport,
-            registry,
-            primitives,
-            useUrlState: useBrowserUrlState,
-            schemaFetcher: (ref: string): Promise<SchemaNode> =>
-                frameJson(ref, 'GET', undefined, text),
-            can: (action, resource) => {
-                if (resource !== 'sitemap' || !context) {
-                    return false;
-                }
-
-                if (action === 'view' || action === 'viewAny') {
-                    return true;
-                }
-
-                // This example only creates and inspects; original /sitemap retains author update/delete.
-                return action === 'create' && context.can?.create === true;
-            },
-            manifestFor: (resource) =>
-                resource === 'sitemap' ? context : undefined,
-            listSlots: shadcnListSlots,
-            editSlots: { ...shadcnEditSlots, FormBody: ExampleFormBody },
-        }),
-        [transport, registry, context, text],
-    );
 
     return (
         <div className="space-y-6 p-6">
@@ -185,8 +108,8 @@ export default function SitemapExample(address: SitemapExamplePageData) {
                         {messages.t('sitemap_example.intro')}
                     </p>
                 </div>
-                {address.mode !== 'list' && (
-                    <Link href={address.listHref}>
+                {page.mode !== 'list' && (
+                    <Link href={page.listHref}>
                         {messages.t('sitemap_example.back_to_list')}
                     </Link>
                 )}
@@ -196,10 +119,10 @@ export default function SitemapExample(address: SitemapExamplePageData) {
             ) : manifest.isError ? (
                 <div role="alert">
                     <p>
-                        {manifest.error instanceof SitemapRequestError
+                        {manifest.error instanceof FrameActionError
                             ? messages.t('sitemap_example.request_failed', {
-                                  method: manifest.error.method,
-                                  url: manifest.error.url,
+                                  method: 'GET',
+                                  url: `${FRAME_PREFIX}/manifest`,
                                   status: manifest.error.status,
                               })
                             : manifest.error.message}
@@ -211,8 +134,8 @@ export default function SitemapExample(address: SitemapExamplePageData) {
             ) : !context ? (
                 <p role="alert">{messages.t('sitemap_example.unavailable')}</p>
             ) : (
-                <FrameProvider value={injection}>
-                    {address.mode === 'list' ? (
+                <frame.Provider>
+                    {page.mode === 'list' ? (
                         <ListShell
                             resource="sitemap"
                             columns={[]}
@@ -225,8 +148,8 @@ export default function SitemapExample(address: SitemapExamplePageData) {
                                 const id = (row as Record<string, unknown>).id;
                                 router.visit(
                                     id === null || id === undefined
-                                        ? address.newHref
-                                        : address.detailHrefTemplate.replace(
+                                        ? page.newHref
+                                        : page.detailHrefTemplate.replace(
                                               '__id__',
                                               encodeURIComponent(String(id)),
                                           ),
@@ -235,19 +158,20 @@ export default function SitemapExample(address: SitemapExamplePageData) {
                         />
                     ) : (
                         <EditShell
-                            key={`${address.mode}:${address.id}`}
+                            key={`${page.mode}:${page.id}`}
                             resource="sitemap"
-                            id={address.mode === 'create' ? null : address.id}
+                            id={page.mode === 'create' ? null : page.id}
+                            manifest={context}
                             container="page"
-                            readOnly={address.mode === 'read'}
+                            readOnly={page.mode === 'read'}
                             schemaPurpose={
-                                address.mode === 'read' ? 'read' : 'write'
+                                page.mode === 'read' ? 'read' : 'write'
                             }
-                            onSaved={() => router.visit(address.listHref)}
-                            onCancel={() => router.visit(address.listHref)}
+                            onSaved={() => router.visit(page.listHref)}
+                            onCancel={() => router.visit(page.listHref)}
                         />
                     )}
-                </FrameProvider>
+                </frame.Provider>
             )}
         </div>
     );

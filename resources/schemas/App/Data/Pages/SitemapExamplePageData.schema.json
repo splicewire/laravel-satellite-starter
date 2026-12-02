@@ -9,18 +9,6 @@
         "id": {
             "type": ["string", "null"]
         },
-        "manifestUrl": {
-            "type": "string"
-        },
-        "resourceUrl": {
-            "type": "string"
-        },
-        "schemaUrl": {
-            "type": "string"
-        },
-        "recordUrlTemplate": {
-            "type": "string"
-        },
         "listHref": {
             "type": "string"
         },
@@ -31,16 +19,6 @@
             "type": "string"
         }
     },
-    "required": [
-        "mode",
-        "id",
-        "manifestUrl",
-        "resourceUrl",
-        "schemaUrl",
-        "recordUrlTemplate",
-        "listHref",
-        "newHref",
-        "detailHrefTemplate"
-    ],
+    "required": ["mode", "id", "listHref", "newHref", "detailHrefTemplate"],
     "$id": "SitemapExamplePageData"
 }

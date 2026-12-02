@@ -31,7 +31,6 @@
     "sitemap_example.loading_permissions": "Loading resource permissions…",
     "sitemap_example.request_failed": ":method :url failed (:status)",
     "sitemap_example.retry_permissions": "Retry permissions",
-    "sitemap_example.sign_in_required": "Sign in before using the Sitemap example.",
     "sitemap_example.singular_label": "link",
     "sitemap_example.title": "Sitemap resource example",
     "sitemap_example.unavailable": "This resource is unavailable to your account."

@@ -16,7 +16,7 @@
 // @schemastud/messages, the page and its catalog REAL; the page's other imports (Inertia, the beam packages, sonner, the host's
 // API clients) are tiny VIRTUAL stubs that render their children and capture the callbacks, so the check measures exactly the copy.
 import { execFileSync } from 'node:child_process';
-import { readFileSync, mkdirSync, writeFileSync, rmSync } from 'node:fs';
+import { mkdirSync, writeFileSync, rmSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createServer } from 'vite';
@@ -29,8 +29,14 @@ const PAGES = [
     'pages/account/agreements.tsx',
     'pages/examples/sitemap-resource.tsx',
 ];
-// modules outside the pages that read the catalog (S4: the sitemap transport's user-facing error)
-const SOURCES = ['examples/sitemap-transport.ts'];
+// modules an ORIGINAL page imports that a later conversion deleted (frame-foundation HFC 05: the sitemap example mounts frame's
+// kit, so its hand transport is gone): each is taken from that page's base beside it, and only an original page resolves to it
+const BEFORE_ONLY = {
+    '@/examples/sitemap-transport': {
+        page: 'pages/examples/sitemap-resource.tsx',
+        file: 'examples/sitemap-transport.ts',
+    },
+};
 const git = (...args) =>
     execFileSync('git', args, { cwd: root, encoding: 'utf8' }).trim();
 
@@ -111,8 +117,10 @@ const STUBS = {
     '@schemastud/frame': `import { createElement, Fragment } from 'react';
         export const FrameProvider = ({ value, children }) => { globalThis.__injection = value; return createElement(Fragment, null, children); };
         export const DefaultFormBody = ({ schema }) => createElement('form', { title: schema.title }, Object.values(schema.properties ?? {}).map((f) => createElement('label', { key: f.title }, f.title)));
-        export const ListShell = () => createElement('section', null, 'frame-shell');
+        export const ListShell = ({ manifest }) => { globalThis.__shellManifest = manifest; return createElement('section', null, 'frame-shell'); };
         export const EditShell = ListShell;
+        export const createFrameKit = (options) => { globalThis.__kit = options; return { Provider: ({ children }) => createElement(Fragment, null, children), useManifest: () => globalThis.__query }; };
+        export class FrameActionError extends Error { constructor(status, body, fallback) { super(fallback); this.status = status; } }
         export const createWidgetRegistry = () => ({});
         export const useBrowserUrlState = () => [{}, () => {}];
         export const createResourceTransport = (impl) => impl;
@@ -127,7 +135,7 @@ const STUBS = {
 const stubPlugin = {
     name: 'host-messages-stubs',
     enforce: 'pre',
-    resolveId(id) {
+    resolveId(id, importer) {
         // vite's alias runs FIRST, so an '@/lib/x' import arrives here as '<root>/resources/js/lib/x': map it back to its '@/' key
         // (before this the '@/' stubs silently never applied: harmless where the real module loads cleanly, wrong where it does not)
         const key = id.startsWith(root + '/resources/js/')
@@ -136,6 +144,10 @@ const stubPlugin = {
                   .slice((root + '/resources/js/').length)
                   .replace(/\.(tsx?|mjs|js)$/, '')
             : id;
+
+        if (Object.hasOwn(BEFORE_ONLY, key) && importer?.startsWith(ORIG)) {
+            return resolve(ORIG, BEFORE_ONLY[key].file);
+        }
 
         return Object.hasOwn(STUBS, key) ? '\0stub:' + key : null;
     },
@@ -159,6 +171,14 @@ for (const p of PAGES) {
     );
     mkdirSync(dirname(resolve(ORIG, p)), { recursive: true });
     writeFileSync(resolve(ORIG, p), text);
+}
+
+for (const { page, file } of Object.values(BEFORE_ONLY)) {
+    mkdirSync(dirname(resolve(ORIG, file)), { recursive: true });
+    writeFileSync(
+        resolve(ORIG, file),
+        git('show', `${BASES[page]}:resources/js/${file}`) + '\n',
+    );
 }
 
 const server = await createServer({
@@ -228,10 +248,6 @@ try {
     };
     globalThis.__query = LOADED;
     const pageProps = {
-        manifestUrl: '/frame/manifest',
-        resourceUrl: '/api/sitemap',
-        schemaUrl: '/api/sitemap/schema',
-        recordUrlTemplate: '/api/sitemap/__id__',
         mode: 'create',
         listHref: '/examples/sitemap-resource',
         endpoints: {},
@@ -410,7 +426,9 @@ try {
     // S4: the sitemap example in EVERY state, byte-identical with no provider and fully marked under pseudo
     const SITEMAP = 'pages/examples/sitemap-resource.tsx';
 
-    // a REAL request failure for the error state: the real frameJson with fetch stubbed to a 404 (never a hand-made message)
+    // the error state's failure, per page: the ORIGINAL page's own transport on a real 404 (fetch stubbed, never a hand-made
+    // message), and for the converted page frame's FrameActionError for the same 404 (frame's kit owns the request since HFC 05;
+    // the page keys its own request line from the status)
     globalThis.document ??= { cookie: '' };
     const realFetch = globalThis.fetch;
     globalThis.fetch = async () => ({
@@ -418,35 +436,48 @@ try {
         status: 404,
         json: async () => ({}),
     });
-    const { frameJson: realFrameJson } = await server.ssrLoadModule(
-        '/resources/js/examples/sitemap-transport.ts',
+    const { frameJson: originalFrameJson } = await server.ssrLoadModule(
+        '/scripts/.host-messages-original/' +
+            BEFORE_ONLY['@/examples/sitemap-transport'].file,
     );
-    const httpError = await realFrameJson('/frame/manifest').then(
+    const httpError = await originalFrameJson('/frame/manifest').then(
         () => null,
         (e) => e,
     );
+    globalThis.fetch = realFetch;
     check(
-        'a real failed request is the English request line',
+        'the original page’s failed request is the English request line',
         httpError?.message === 'GET /frame/manifest failed (404)',
         httpError?.message,
     );
+    const { FrameActionError } = await server.ssrLoadModule('@schemastud/frame');
+    const frameError = new FrameActionError(
+        404,
+        {},
+        'GET /frame/manifest failed (404).',
+    );
+    const failed404 = (error) => ({
+        isPending: false,
+        isError: true,
+        error,
+        refetch() {},
+    });
 
-    for (const [label, q] of [
-        ['pending', { isPending: true }],
-        [
-            'error (a real 404)',
-            { isPending: false, isError: true, error: httpError, refetch() {} },
-        ],
+    for (const [label, qBefore, qAfter] of [
+        ['pending', { isPending: true }, { isPending: true }],
+        ['error (a 404)', failed404(httpError), failed404(frameError)],
         [
             'no access',
             { isPending: false, isError: false, data: { contexts: {} } },
+            { isPending: false, isError: false, data: { contexts: {} } },
         ],
     ]) {
-        globalThis.__query = q;
+        globalThis.__query = qBefore;
         const before = await render(
             '/scripts/.host-messages-original/' + SITEMAP,
             false,
         );
+        globalThis.__query = qAfter;
         const plain = await render('/resources/js/' + SITEMAP, false);
         const pseudo = await render('/resources/js/' + SITEMAP, true);
         check(
@@ -476,9 +507,12 @@ try {
             externalUrl: { title: 'externalUrl' },
         },
     };
+    // the original page handed its slots to a raw FrameProvider; the converted page hands them to its kit
     const formOf = async (file, withProvider) => {
         await render(file, withProvider);
-        const Body = globalThis.__injection.editSlots.FormBody;
+        const Body = file.startsWith('/scripts/.host-messages-original/')
+            ? globalThis.__injection.editSlots.FormBody
+            : globalThis.__kit.editSlots.FormBody;
         const el = createElement(Body, { schema });
 
         return renderToStaticMarkup(
@@ -509,127 +543,23 @@ try {
         formUnmarked.length === 0 && /⟦/.test(formPseudo),
         formUnmarked,
     );
-    // its TRANSPORT's user-facing error, end to end: no signed-in user -> the transport the page built rejects with the seam's line
-    globalThis.__noUser = true;
-
-    for (const [withProvider, expect, label] of [
-        [true, (m) => /^⟦[\s\S]*⟧$/.test(m), 'marked'],
-        [
-            false,
-            (m) => m === 'Sign in before using the Sitemap example.',
-            'plain English',
-        ],
-    ]) {
-        await render('/resources/js/' + SITEMAP, withProvider);
-        const msg = await globalThis.__injection.transport
-            .get('sitemap', 1)
-            .then(
-                () => null,
-                (e) => e.message,
-            );
-        check(
-            `${SITEMAP}: the transport's sign-in error, from the page's own transport, is ${label}`,
-            expect(msg ?? ''),
-            msg,
-        );
-    }
-
-    globalThis.__noUser = false;
-    // the page's OWN transport and schemaFetcher on a real 500: the keyed request line (marked under pseudo, English with none)
-    globalThis.fetch = async () => ({
-        ok: false,
-        status: 500,
-        json: async () => ({}),
-    });
-
-    for (const [withProvider, expect, label] of [
-        [
-            true,
-            (m) =>
-                /^⟦[\s\S]*⟧$/.test(m) &&
-                m.includes('/api/sitemap') &&
-                m.includes('500'),
-            'marked, method/url/status inside',
-        ],
-        [
-            false,
-            (m) => m === 'GET /api/sitemap failed (500)',
-            'the English request line',
-        ],
-    ]) {
-        await render('/resources/js/' + SITEMAP, withProvider);
-        const listMsg = await globalThis.__injection.transport
-            .list('sitemap', {})
-            .then(
-                () => null,
-                (e) => e.message,
-            );
-        check(
-            `${SITEMAP}: the transport's failed request is ${label}`,
-            expect(listMsg ?? ''),
-            listMsg,
-        );
-        const schemaMsg = await globalThis.__injection
-            .schemaFetcher('/api/sitemap')
-            .then(
-                () => null,
-                (e) => e.message,
-            );
-        check(
-            `${SITEMAP}: schemaFetcher's failed request is ${label}`,
-            expect(schemaMsg ?? ''),
-            schemaMsg,
-        );
-    }
-
-    globalThis.fetch = realFetch;
-    // the transport is built ONCE: its memo depends on the stable text function, never on the messages (no rebuild per catalog)
-    // (S4 confirm nit 3) read with readFileSync, and take EXACTLY the useMemo(...) call by matching its parentheses, never a slice
-    // up to whatever declaration happens to come next
-    const pageSrc = readFileSync(
-        resolve(root, 'resources/js', SITEMAP),
-        'utf8',
-    );
-    const memoAt = pageSrc.indexOf('const transport = useMemo(');
-    const memo = (() => {
-        if (memoAt < 0) {
-            return '';
-        }
-
-        const open = pageSrc.indexOf('(', memoAt);
-
-        for (let i = open, depth = 0; i < pageSrc.length; i++) {
-            if (pageSrc[i] === '(') {
-                depth++;
-            } else if (pageSrc[i] === ')' && --depth === 0) {
-                return pageSrc.slice(memoAt, i + 1);
-            }
-        }
-
-        return '';
-    })();
-    check(
-        `${SITEMAP}: the transport memo depends on the stable text, not on the messages`,
-        /\btext,/.test(memo) && !/\bmessages\b/.test(memo),
-        memo.slice(-200),
-    );
-
-    // the record NOUN Frame shows ('New link', …): the manifest the page injects carries it through the seam
+    // the record NOUN Frame shows ('New link', …): the manifest the page hands its shell carries it through the seam (frame's
+    // own request lines are frame's since HFC 05: the kit's transport raises FrameActionError, so no host transport reads the seam)
     for (const [withProvider, expect, label] of [
         [true, (s) => /^⟦[\s\S]*⟧$/.test(s), 'marked'],
         [false, (s) => s === 'link', "'link'"],
     ]) {
+        globalThis.__shellManifest = undefined;
         await render('/resources/js/' + SITEMAP, withProvider);
-        const noun =
-            globalThis.__injection.manifestFor('sitemap')?.singularLabel;
+        const noun = globalThis.__shellManifest?.singularLabel;
         check(
-            `${SITEMAP}: the injected manifest's singularLabel is ${label}`,
+            `${SITEMAP}: the manifest handed to the shell carries a singularLabel that is ${label}`,
             expect(noun ?? ''),
             noun,
         );
     }
 
-    const src = PAGES.concat(SOURCES)
+    const src = PAGES
         .map((p) =>
             execFileSync('cat', [resolve(root, 'resources/js', p)], {
                 encoding: 'utf8',

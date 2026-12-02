@@ -154,13 +154,14 @@ inherits the four original fields and declares that computed ID, without a secon
 using the configured generator's `forResponse()`. Default/explicit write and other resources
 retain the previous resolver or fallback; ID never becomes a write input.
 
-The host page composes public FrameProvider/ListShell/EditShell/createResourceTransport and
-existing UI/shadcn slots inside the starter's AppLayout/QueryClient/theme. A small presentation
-slot supplies human field titles without changing field names or validation. It restricts its own
-surface to create/inspect while leaving the normal resource authoring route intact. Its transport
-uses real raw Frame envelopes, same-origin sessions/CSRF, actual manifest capabilities and a stable
-per-actor identity. No private Beam provider, fake can-all, global cache rewrite or newer authoring
-stack is involved. The older packaged console adapter is intentionally unchanged.
+The host page mounts frame with one module-scope `createFrameKit({ prefix: '/frame' })` and renders
+ListShell/EditShell inside the starter's AppLayout/QueryClient/theme. The kit owns the transport
+(raw Frame envelopes, same-origin session/CSRF, a FrameActionError on any non-2xx), the default
+UI/shadcn slots, the schema fetch and the manifest read. A small presentation FormBody slot supplies
+human field titles without changing field names or validation. It restricts its own surface to
+create/inspect while leaving the normal resource authoring route intact: create follows the actor's
+real manifest capability, and the detail is read-only. No private Beam provider, fake can-all,
+global cache rewrite or newer authoring stack is involved. The older packaged console adapter is intentionally unchanged.
 
 Create requests `/frame/resources/sitemap/schema`. Explicit detail requests the same endpoint
 with `?purpose=read`. FormMode and disabled interaction are separate from this projection axis.

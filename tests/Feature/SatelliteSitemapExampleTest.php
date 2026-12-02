@@ -89,7 +89,8 @@ class SatelliteSitemapExampleTest extends TestCase
         foreach (['' => 'list', '/new' => 'create', '/'.$row['id'] => 'read'] as $suffix => $mode) {
             $this->get('/examples/sitemap-resource'.$suffix)->assertOk()->assertInertia(fn (Assert $page) => $page
                 ->component('examples/sitemap-resource')->where('mode', $mode)
-                ->where('listHref', '/examples/sitemap-resource')->where('schemaUrl', '/frame/resources/sitemap/schema'));
+                ->where('listHref', '/examples/sitemap-resource')->where('newHref', '/examples/sitemap-resource/new')
+                ->missing('schemaUrl'));
         }
         $this->putJson('/frame/resources/sitemap/records/'.$row['id'], ['label' => 'After', 'href' => '/after'])->assertOk();
         $this->getJson('/frame/resources/sitemap/records/'.$row['id'])->assertOk()->assertJsonPath('data.label', 'After');

@@ -5,6 +5,7 @@
     "type": "module",
     "scripts": {
         "test:messages": "node scripts/check-host-messages.mjs",
+        "test:actor-scope": "node scripts/check-sitemap-actor-scope.mjs",
         "build": "pnpm run types:check && vite build",
         "build:ssr": "pnpm run types:check && vite build && vite build --ssr",
         "dev": "composer types:generate && vite",
