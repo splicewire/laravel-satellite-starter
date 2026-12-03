@@ -31,6 +31,14 @@ RUN --mount=type=secret,id=gh_app_token,required=false \
 COPY . .
 RUN composer dump-autoload --optimize --no-dev --classmap-authoritative
 
+# Octane runtime substrate (octane-runtime-substrate#14): install the FrankenPHP server binary at
+# build time so the container serves the app through Octane instead of `php artisan serve`. The
+# committed config/octane.php pins `frankenphp`, so --server here only drives the binary download;
+# octane:install does NOT overwrite the committed config (no --force). The binary lands at
+# base_path('frankenphp') == /app/frankenphp and rides `COPY --from=builder /app` into the runtime
+# image. A failed download exits non-zero and fails the build loudly (no silent dev-server fallback).
+RUN php artisan octane:install --server=frankenphp --no-interaction
+
 # Generation boots Laravel without requiring an APP_KEY or a database connection. Vite
 # reads this throwaway .env so VITE_APP_NAME is compiled into the bundle. Remove it after
 # building; runtime values are injected by the deployment environment.
