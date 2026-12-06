@@ -5,6 +5,13 @@
 
 // Friendly, non-namespaced re-exports of each return DTO (the `type X = App.Data.Y` bridges).
 
+export type AgreementConsentRequestData = import("./Splicewire/Beam/Agreements/Data").AgreementConsentRequestData;
+export type AgreementData = import("./Splicewire/Beam/Agreements/Data").AgreementData;
+export type AgreementEntryData = import("./Splicewire/Beam/Agreements/Data").AgreementEntryData;
+export type AgreementLedgerData = import("./Splicewire/Beam/Agreements/Operator").AgreementLedgerData;
+export type AgreementOrganisationEntryData = import("./Splicewire/Beam/Agreements/Data").AgreementOrganisationEntryData;
+export type AgreementRegistryData = import("./Splicewire/Beam/Agreements/Operator").AgreementRegistryData;
+export type AgreementVersionRowData = import("./Splicewire/Beam/Agreements/Operator").AgreementVersionRowData;
 export type AuthUserData = import("./Splicewire/Beam/Accounts/Data").AuthUserData;
 export type BeamUxEntryBodyData = import("./Splicewire/Beam/Ux/Data").BeamUxEntryBodyData;
 export type BeamUxEntryBodyInputData = import("./Splicewire/Beam/Ux/Data").BeamUxEntryBodyInputData;
@@ -16,6 +23,8 @@ export type EntryComponentDuplicateOutputData = import("./Splicewire/Beam/Ux/Dat
 export type EntryMakeEditableOutputData = import("./Splicewire/Beam/Ux/Data").EntryMakeEditableOutputData;
 export type EntryPublicationData = import("./Splicewire/Beam/Ux/Data").EntryPublicationData;
 export type EntrySourceData = import("./Splicewire/Beam/Ux/Data").EntrySourceData;
+export type EntryVersionSnapshotData = import("./Splicewire/Beam/Ux/Data").EntryVersionSnapshotData;
+export type EntryWorkflowAttemptData = import("./Splicewire/Beam/Ux/Data").EntryWorkflowAttemptData;
 export type FileBatchReconcileResultData = import("./Splicewire/Beam/Ux/Data").FileBatchReconcileResultData;
 export type FileInspectionData = import("./Splicewire/Beam/Ux/Data").FileInspectionData;
 export type FileReconcileResultData = import("./Splicewire/Beam/Ux/Data").FileReconcileResultData;
@@ -33,3 +42,4 @@ export type ReleaseFilesData = import("./Splicewire/Beam/Ux/Data").ReleaseFilesD
 export type ReleaseReadinessData = import("./Splicewire/Beam/Ux/Data").ReleaseReadinessData;
 export type ReleaseRecordingData = import("./Splicewire/Beam/Ux/Data").ReleaseRecordingData;
 export type TeamData = import("./Splicewire/Beam/Accounts/Data").TeamData;
+export type WorkflowProjectionData = import("./Splicewire/Beam/Workflows/Data").WorkflowProjectionData;

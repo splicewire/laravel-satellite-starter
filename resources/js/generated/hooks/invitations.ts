@@ -10,11 +10,11 @@ import { route } from '@/lib/routes';
 
 type MutationOpts<T, V> = Omit<Partial<UseMutationOptions<T, Error, V>>, 'mutationFn'>;
 
-export type InvitationsRedeemVars = { params: { id: string | number } };
+export type InvitationsRedeemVars = { params: { id: string | number }; body: import("../Splicewire/Beam/Accounts/Data").RedeemInvitationData };
 export function useInvitationsRedeem(options?: MutationOpts<import("../Splicewire/Beam/Accounts/Data").InvitationAcceptedData, InvitationsRedeemVars>) {
     return useMutation({
         mutationFn: async (vars: InvitationsRedeemVars) => {
-            const res = await api.post(route('invitations.redeem', vars.params));
+            const res = await api.post(route('invitations.redeem', vars.params), vars.body);
 
             return res.data.data as import("../Splicewire/Beam/Accounts/Data").InvitationAcceptedData;
         },

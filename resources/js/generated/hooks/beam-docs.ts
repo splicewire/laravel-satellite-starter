@@ -7,6 +7,7 @@ import { useQuery } from '@tanstack/react-query';
 import type { UseQueryOptions } from '@tanstack/react-query';
 import { api } from '@/lib/api';
 import { route } from '@/lib/routes';
+import { beamQuery } from '../query';
 
 type QueryOpts<T> = Omit<Partial<UseQueryOptions<T, Error, T>>, 'queryKey' | 'queryFn'>;
 
@@ -22,11 +23,11 @@ export function useBeamDocsPhpApiIndex(options?: QueryOpts<import("../Splicewire
     });
 }
 
-export function useBeamDocsPhpApiSymbol(options?: QueryOpts<import("../Splicewire/Beam/Docs/Data").PhpApiSymbolData>) {
+export function useBeamDocsPhpApiSymbol(input: import("../Splicewire/Beam/Docs/Data").PhpApiSymbolInputData, options?: QueryOpts<import("../Splicewire/Beam/Docs/Data").PhpApiSymbolData>) {
     return useQuery({
-        queryKey: ['beam-docs.php-api-symbol'],
+        queryKey: ['beam-docs.php-api-symbol', input],
         queryFn: async () => {
-            const res = await api.get(route('beam-docs.php-api-symbol'));
+            const res = await api.get(route('beam-docs.php-api-symbol') + beamQuery(input));
 
             return res.data.data as import("../Splicewire/Beam/Docs/Data").PhpApiSymbolData;
         },
@@ -34,11 +35,11 @@ export function useBeamDocsPhpApiSymbol(options?: QueryOpts<import("../Splicewir
     });
 }
 
-export function useBeamDocsSearch(options?: QueryOpts<import("../Splicewire/Beam/Docs/Data").DocsSearchResultsData>) {
+export function useBeamDocsSearch(input: import("../Splicewire/Beam/Docs/Data").DocsSearchInputData, options?: QueryOpts<import("../Splicewire/Beam/Docs/Data").DocsSearchResultsData>) {
     return useQuery({
-        queryKey: ['beam-docs.search'],
+        queryKey: ['beam-docs.search', input],
         queryFn: async () => {
-            const res = await api.get(route('beam-docs.search'));
+            const res = await api.get(route('beam-docs.search') + beamQuery(input));
 
             return res.data.data as import("../Splicewire/Beam/Docs/Data").DocsSearchResultsData;
         },

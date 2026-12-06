@@ -6,6 +6,48 @@ export interface FrameResources {
         createResult: import('./Splicewire/Beam/Accounts/Data').AccessGrantData;
         actions: {};
     };
+    'agreement-consent-requests': {
+        row: import('./Splicewire/Beam/Agreements/Data').AgreementConsentRequestData;
+        edit: import('./Splicewire/Beam/Agreements/Data').AgreementConsentRequestData;
+        createResult: import('./Splicewire/Beam/Agreements/Data').AgreementConsentRequestData;
+        actions: { 'request': import('./Splicewire/Beam/Agreements/Data').RequestConsentInputData };
+    };
+    'agreement-entries': {
+        row: import('./Splicewire/Beam/Agreements/Data').AgreementEntryData;
+        edit: import('./Splicewire/Beam/Agreements/Data').AgreementEntryData;
+        createResult: import('./Splicewire/Beam/Agreements/Data').AgreementEntryData;
+        actions: { 'withdraw': null };
+    };
+    'agreement-ledger': {
+        row: import('./Splicewire/Beam/Agreements/Operator').AgreementLedgerData;
+        edit: import('./Splicewire/Beam/Agreements/Operator').AgreementLedgerData;
+        createResult: import('./Splicewire/Beam/Agreements/Operator').AgreementLedgerData;
+        actions: { 'export': import('./Splicewire/Beam/Agreements/Operator').ExportPartyHistoryInputData };
+    };
+    'agreement-organisation-entries': {
+        row: import('./Splicewire/Beam/Agreements/Data').AgreementOrganisationEntryData;
+        edit: import('./Splicewire/Beam/Agreements/Data').AgreementOrganisationEntryData;
+        createResult: import('./Splicewire/Beam/Agreements/Data').AgreementOrganisationEntryData;
+        actions: { 'withdraw': null };
+    };
+    'agreement-registry': {
+        row: import('./Splicewire/Beam/Agreements/Operator').AgreementRegistryData;
+        edit: import('./Splicewire/Beam/Agreements/Operator').AgreementRegistryData;
+        createResult: import('./Splicewire/Beam/Agreements/Operator').AgreementRegistryData;
+        actions: {};
+    };
+    'agreement-versions': {
+        row: import('./Splicewire/Beam/Agreements/Operator').AgreementVersionRowData;
+        edit: import('./Splicewire/Beam/Agreements/Operator').AgreementVersionRowData;
+        createResult: import('./Splicewire/Beam/Agreements/Operator').AgreementVersionRowData;
+        actions: {};
+    };
+    'agreements': {
+        row: import('./Splicewire/Beam/Agreements/Data').AgreementData;
+        edit: import('./Splicewire/Beam/Agreements/Data').AgreementData;
+        createResult: import('./Splicewire/Beam/Agreements/Data').AgreementData;
+        actions: { 'accept': import('./Splicewire/Beam/Agreements/Data').AcceptAgreementInputData; 'acknowledge': import('./Splicewire/Beam/Agreements/Data').AcceptAgreementInputData };
+    };
     'analytics-audience': {
         row: import('./Splicewire/Beam/Analytics/Data').AnalyticsFigureData;
         edit: import('./Splicewire/Beam/Analytics/Data').AnalyticsFigureData;
@@ -58,7 +100,7 @@ export interface FrameResources {
         row: import('./Splicewire/Beam/Data/Config').ConfigSectionData;
         edit: import('./Splicewire/Beam/Data/Config').ConfigSectionData;
         createResult: import('./Splicewire/Beam/Data/Config').ConfigSectionData;
-        actions: {};
+        actions: { 'discard-draft': import('./Splicewire/Beam/Data/Config').ConfigSectionRefInputData; 'lock': import('./Splicewire/Beam/Data/Config').ConfigLockInputData; 'publish': import('./Splicewire/Beam/Data/Config').ConfigSectionRefInputData; 'restore': import('./Splicewire/Beam/Data/Config').ConfigRestoreInputData; 'save-draft': import('./Splicewire/Beam/Data/Config').ConfigSaveDraftInputData; 'versions': import('./Splicewire/Beam/Data/Config').ConfigSectionRefInputData };
     };
     'beam-ux-entry': {
         row: import('./Splicewire/Beam/Ux/Data').BeamUxEntryData;
@@ -124,6 +166,12 @@ export interface FrameResources {
         row: import('./Splicewire/Beam/Accounts/Data').InvitationData;
         edit: import('./Splicewire/Beam/Accounts/Data').CreateInvitationData;
         createResult: import('./Splicewire/Beam/Accounts/Data').InvitationData;
+        actions: {};
+    };
+    'me': {
+        row: import('./Splicewire/Beam/Accounts/Data').AuthUserData;
+        edit: import('./Splicewire/Beam/Accounts/Data').AuthUserData;
+        createResult: import('./Splicewire/Beam/Accounts/Data').AuthUserData;
         actions: {};
     };
     'members': {

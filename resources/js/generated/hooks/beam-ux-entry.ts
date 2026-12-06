@@ -7,6 +7,7 @@ import { useMutation, useQuery } from '@tanstack/react-query';
 import type { UseMutationOptions, UseQueryOptions } from '@tanstack/react-query';
 import { api } from '@/lib/api';
 import { route } from '@/lib/routes';
+import { beamQuery } from '../query';
 
 type QueryOpts<T> = Omit<Partial<UseQueryOptions<T, Error, T>>, 'queryKey' | 'queryFn'>;
 type MutationOpts<T, V> = Omit<Partial<UseMutationOptions<T, Error, V>>, 'mutationFn'>;
@@ -155,11 +156,11 @@ export function useBeamUxEntryReadSource(options?: MutationOpts<import("../Splic
     });
 }
 
-export function useBeamUxEntryResolveRef(options?: QueryOpts<import("../Splicewire/Beam/Ux/Data").PageEntryRefData>) {
+export function useBeamUxEntryResolveRef(input: import("../Splicewire/Beam/Ux/Data").PageEntryRefInputData, options?: QueryOpts<import("../Splicewire/Beam/Ux/Data").PageEntryRefData>) {
     return useQuery({
-        queryKey: ['beam-ux-entry.resolve-ref'],
+        queryKey: ['beam-ux-entry.resolve-ref', input],
         queryFn: async () => {
-            const res = await api.get(route('beam-ux-entry.resolve-ref'));
+            const res = await api.get(route('beam-ux-entry.resolve-ref') + beamQuery(input));
 
             return res.data.data as import("../Splicewire/Beam/Ux/Data").PageEntryRefData;
         },
@@ -174,6 +175,18 @@ export function useBeamUxEntryRestore(options?: MutationOpts<import("../Splicewi
             const res = await api.post(route('beam-ux-entry.restore', vars.params), vars.body);
 
             return res.data.data as import("../Splicewire/Beam/Ux/Data").EntryPublicationData;
+        },
+        ...options,
+    });
+}
+
+export type BeamUxEntrySaveBlocksVars = { params: { id: string | number }; body: import("../Splicewire/Beam/Ux/Data").CanvasBodyInputData };
+export function useBeamUxEntrySaveBlocks(options?: MutationOpts<import("../Splicewire/Beam/Ux/Data").BeamUxEntryBodyData, BeamUxEntrySaveBlocksVars>) {
+    return useMutation({
+        mutationFn: async (vars: BeamUxEntrySaveBlocksVars) => {
+            const res = await api.post(route('beam-ux-entry.save-blocks', vars.params), vars.body);
+
+            return res.data.data as import("../Splicewire/Beam/Ux/Data").BeamUxEntryBodyData;
         },
         ...options,
     });
@@ -203,6 +216,30 @@ export function useBeamUxEntrySaveDraft(options?: MutationOpts<import("../Splice
     });
 }
 
+export type BeamUxEntryTransitionVars = { params: { id: string | number }; body: import("../Splicewire/Beam/Workflows/Data").WorkflowTransitionRequestData };
+export function useBeamUxEntryTransition(options?: MutationOpts<import("../Splicewire/Beam/Ux/Data").EntryWorkflowAttemptData, BeamUxEntryTransitionVars>) {
+    return useMutation({
+        mutationFn: async (vars: BeamUxEntryTransitionVars) => {
+            const res = await api.post(route('beam-ux-entry.transition', vars.params), vars.body);
+
+            return res.data.data as import("../Splicewire/Beam/Ux/Data").EntryWorkflowAttemptData;
+        },
+        ...options,
+    });
+}
+
+export function useBeamUxEntryVersion(params: { id: string | number }, input: import("../Splicewire/Beam/Ux/Data").EntryVersionShowInputData, options?: QueryOpts<import("../Splicewire/Beam/Ux/Data").EntryVersionSnapshotData>) {
+    return useQuery({
+        queryKey: ['beam-ux-entry.version', params, input],
+        queryFn: async () => {
+            const res = await api.get(route('beam-ux-entry.version', params) + beamQuery(input));
+
+            return res.data.data as import("../Splicewire/Beam/Ux/Data").EntryVersionSnapshotData;
+        },
+        ...options,
+    });
+}
+
 export function useBeamUxEntryVersions(params: { id: string | number }, options?: QueryOpts<import("../Splicewire/Beam/Ux/Data").EntryPublicationData>) {
     return useQuery({
         queryKey: ['beam-ux-entry.versions', params],
@@ -210,6 +247,18 @@ export function useBeamUxEntryVersions(params: { id: string | number }, options?
             const res = await api.get(route('beam-ux-entry.versions', params));
 
             return res.data.data as import("../Splicewire/Beam/Ux/Data").EntryPublicationData;
+        },
+        ...options,
+    });
+}
+
+export type BeamUxEntryWorkflowVars = { params: { id: string | number } };
+export function useBeamUxEntryWorkflow(options?: MutationOpts<import("../Splicewire/Beam/Workflows/Data").WorkflowProjectionData, BeamUxEntryWorkflowVars>) {
+    return useMutation({
+        mutationFn: async (vars: BeamUxEntryWorkflowVars) => {
+            const res = await api.post(route('beam-ux-entry.workflow', vars.params));
+
+            return res.data.data as import("../Splicewire/Beam/Workflows/Data").WorkflowProjectionData;
         },
         ...options,
     });
