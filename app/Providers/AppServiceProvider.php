@@ -13,6 +13,7 @@ use Carbon\CarbonImmutable;
 use Database\Seeders\AuthPagesSeeder;
 use Database\Seeders\DemoUsersSeeder;
 use Database\Seeders\RealmNavSeeder;
+use Illuminate\Database\Eloquent\Relations\Relation;
 use Illuminate\Routing\Router;
 use Illuminate\Support\Facades\Date;
 use Illuminate\Support\Facades\DB;
@@ -73,6 +74,7 @@ class AppServiceProvider extends ServiceProvider
         }
 
         $this->configureDefaults();
+        $this->registerMorphAliases();
         if (config('canonical-mdx.enabled', false)) {
             config(['beam.ux.releases.review_required' => true, 'beam.ux.releases.allow_self_approval' => false]);
         }
@@ -143,6 +145,25 @@ class AppServiceProvider extends ServiceProvider
     protected function registerAuthoringGates(): void
     {
         Gate::define('beam-docs.publish', fn (User $user): bool => $user->can('ux.operator.author'));
+    }
+
+    /**
+     * Alias the host's own models in the morph map (ADR-0118, credential-scope 13).
+     *
+     * The alias is the prefix of every permission name the cascade derives for the model, so without it the
+     * user's names were `appmodelsuser.*` and no other host understands them. The flagship aliases its user
+     * `user`, and so does this starter now. Package models alias themselves in their own providers, which
+     * boot before this one. `morphMap()` merges, so this adds the host's entry without replacing theirs.
+     *
+     * ⚠️ The alias is stored in every polymorphic `*_type` column the user is written to, so it ships with
+     * `shared/2026_12_12_000000_store_the_user_morph_alias`, which rewrites the rows stored under the class
+     * name. Never rename it without a data migration.
+     */
+    protected function registerMorphAliases(): void
+    {
+        Relation::morphMap([
+            'user' => User::class,
+        ]);
     }
 
     /**
